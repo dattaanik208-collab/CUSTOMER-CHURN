@@ -1,0 +1,1451 @@
+OrderID,OrderDate,CustomerID,Product,Category,Quantity,UnitPrice,Region,Channel
+ORD-10101,2024-01-01,CUST-0021,Wireless Mouse,Electronics,1,26.78,West,Mobile App
+ORD-10242,2024-01-01,CUST-0001,Smart Watch,Electronics,1,79.21,West,Mobile App
+ORD-10865,2024-01-01,CUST-0115,Coffee Maker,Home,3,79.67,South,Online
+ORD-11029,2024-01-01,CUST-0164,Storage Basket,Home,1,20.04,South,Online
+ORD-11293,2024-01-01,CUST-0115,Sunscreen,Beauty,2,16.26,South,Online
+ORD-10485,2024-01-02,CUST-0126,Storage Basket,Home,1,19.55,East,Marketplace
+ORD-10993,2024-01-02,CUST-0179,Bluetooth Speaker,Electronics,2,54.1,West,Online
+ORD-11118,2024-01-03,CUST-0147,Storage Basket,Home,2,17.02,West,Marketplace
+ORD-11335,2024-01-04,CUST-0005,T-shirt,Apparel,1,22.54,North,Mobile App
+ORD-11372,2024-01-04,CUST-0059,Coffee Maker,Home,1,69.77,West,Online
+ORD-10622,2024-01-05,CUST-0173,Desk Lamp,Home,1,31.28,East,Online
+ORD-10866,2024-01-05,CUST-0163,Wireless Mouse,Electronics,4,21.94,North,Online
+ORD-11446,2024-01-05,CUST-0156,Backpack,Apparel,1,50.51,North,Mobile App
+ORD-10623,2024-01-06,CUST-0024,Desk Lamp,Home,1,33.1,West,Online
+ORD-10906,2024-01-06,CUST-0144,Coffee Maker,Home,2,76.18,South,Mobile App
+ORD-11190,2024-01-06,CUST-0112,Storage Basket,Home,1,20.21,West,Mobile App
+ORD-10036,2024-01-07,CUST-0126,Coffee Maker,Home,1,71.05,East,Mobile App
+ORD-10296,2024-01-09,CUST-0002,Wireless Mouse,Electronics,1,22.56,East,Online
+ORD-10630,2024-01-09,CUST-0137,T-shirt,Apparel,2,22.61,North,Marketplace
+ORD-10985,2024-01-09,CUST-0133,Running Shoes,Apparel,3,78.78,South,Online
+ORD-11277,2024-01-09,CUST-0040,Wireless Mouse,Electronics,1,24.18,Central,Mobile App
+ORD-10956,2024-01-10,CUST-0007,Skin Care Set,Beauty,1,48.91,East,Marketplace
+ORD-11390,2024-01-10,CUST-0158,Hoodie,Apparel,1,48.83,North,Mobile App
+ORD-10056,2024-01-11,CUST-0113,Running Shoes,Apparel,2,79.55,West,Marketplace
+ORD-10204,2024-01-11,CUST-0142,Hoodie,Apparel,1,48.25,North,Mobile App
+ORD-10671,2024-01-11,CUST-0046,Headphones,Electronics,1,59.27,Central,Online
+ORD-11150,2024-01-11,CUST-0017,Desk Lamp,Home,2,37.06,North,Mobile App
+ORD-10669,2024-01-12,CUST-0003,Sunscreen,Beauty,4,18.59,East,Marketplace
+ORD-11212,2024-01-12,CUST-0027,Bluetooth Speaker,Electronics,1,46.8,West,Online
+ORD-10467,2024-01-13,CUST-0024,Hair Dryer,Beauty,1,56.26,West,Mobile App
+ORD-10631,2024-01-13,CUST-0161,Storage Basket,Home,2,19.91,Central,Marketplace
+ORD-10153,2024-01-14,CUST-0108,Bluetooth Speaker,Electronics,1,53.72,North,Mobile App
+ORD-11047,2024-01-14,CUST-0061,Hoodie,Apparel,1,47.03,North,Mobile App
+ORD-11079,2024-01-14,CUST-0170,T-shirt,Apparel,4,22.63,North,Online
+ORD-10936,2024-01-15,CUST-0167,Hoodie,Apparel,1,53.32,East,Online
+ORD-10708,2024-01-16,CUST-0146,Throw Blanket,Home,1,39.5,Central,Marketplace
+ORD-10579,2024-01-17,CUST-0039,Face Moisturizer,Beauty,1,29.72,North,Mobile App
+ORD-11092,2024-01-17,CUST-0172,Wireless Mouse,Electronics,1,25.82,North,Marketplace
+ORD-10605,2024-01-18,CUST-0029,Wireless Mouse,Electronics,1,26.49,South,Online
+ORD-10657,2024-01-18,CUST-0100,Hoodie,Apparel,1,48.99,North,Mobile App
+ORD-11374,2024-01-18,CUST-0180,Desk Lamp,Home,3,37.82,North,Online
+ORD-10193,2024-01-20,CUST-0171,Headphones,Electronics,1,67.72,West,Online
+ORD-10418,2024-01-20,CUST-0073,Bluetooth Speaker,Electronics,2,49.74,South,Online
+ORD-10809,2024-01-20,CUST-0111,Throw Blanket,Home,2,45.29,West,Mobile App
+ORD-10813,2024-01-20,CUST-0013,T-shirt,Apparel,1,22.76,South,Marketplace
+ORD-11167,2024-01-20,CUST-0072,T-shirt,Apparel,1,22.14,South,Mobile App
+ORD-11186,2024-01-20,CUST-0153,Backpack,Apparel,1,49.45,South,Mobile App
+ORD-11337,2024-01-21,CUST-0096,Headphones,Electronics,1,57.21,South,Mobile App
+ORD-11384,2024-01-22,CUST-0095,Desk Lamp,Home,1,37.01,East,Online
+ORD-10547,2024-01-23,CUST-0121,Face Moisturizer,Beauty,2,30.86,West,Online
+ORD-11185,2024-01-23,CUST-0127,Hoodie,Apparel,1,45.21,North,Mobile App
+ORD-10175,2024-01-24,CUST-0178,Wireless Mouse,Electronics,1,26.01,South,Online
+ORD-10315,2024-01-24,CUST-0040,Face Moisturizer,Beauty,1,30.87,Central,Online
+ORD-10355,2024-01-24,CUST-0019,Coffee Maker,Home,2,80.25,North,Mobile App
+ORD-10169,2024-01-25,CUST-0035,Smart Watch,Electronics,1,96.4,South,Online
+ORD-10598,2024-01-25,CUST-0012,Skin Care Set,Beauty,2,46.74,West,Mobile App
+ORD-10815,2024-01-25,CUST-0179,Running Shoes,Apparel,1,83.69,West,Online
+ORD-11049,2024-01-25,CUST-0152,Bluetooth Speaker,Electronics,1,43.75,Central,Mobile App
+ORD-11256,2024-01-25,CUST-0018,Desk Lamp,Home,1,38.9,Central,Mobile App
+ORD-10913,2024-01-26,CUST-0147,Running Shoes,Apparel,1,85.22,West,Online
+ORD-10192,2024-01-27,CUST-0073,Headphones,Electronics,2,57.86,South,Mobile App
+ORD-11271,2024-01-27,CUST-0018,Headphones,Electronics,1,63.42,Central,Marketplace
+ORD-10459,2024-01-28,CUST-0180,Headphones,Electronics,1,59.44,North,Marketplace
+ORD-10010,2024-01-30,CUST-0052,Hoodie,Apparel,1,48.39,East,Mobile App
+ORD-10348,2024-01-30,CUST-0121,Face Moisturizer,Beauty,2,31.22,West,Mobile App
+ORD-10410,2024-01-30,CUST-0180,Throw Blanket,Home,1,39.68,North,Mobile App
+ORD-11383,2024-01-31,CUST-0053,Hoodie,Apparel,2,51.5,Central,Online
+ORD-10337,2024-02-02,CUST-0096,Running Shoes,Apparel,1,71.41,South,Online
+ORD-11031,2024-02-02,CUST-0087,Headphones,Electronics,1,61.22,East,Online
+ORD-10946,2024-02-05,CUST-0028,Hoodie,Apparel,1,44.41,East,Mobile App
+ORD-10035,2024-02-06,CUST-0151,Face Moisturizer,Beauty,1,29.31,South,Marketplace
+ORD-10751,2024-02-06,CUST-0032,Desk Lamp,Home,1,37.68,Central,Marketplace
+ORD-11144,2024-02-06,CUST-0085,Wireless Mouse,Electronics,1,26.79,Central,Marketplace
+ORD-10244,2024-02-07,CUST-0025,Smart Watch,Electronics,1,85.42,East,Mobile App
+ORD-10264,2024-02-07,CUST-0167,Wireless Mouse,Electronics,1,25.81,East,Online
+ORD-11445,2024-02-07,CUST-0108,Smart Watch,Electronics,2,87.75,North,Mobile App
+ORD-11040,2024-02-08,CUST-0176,Smart Watch,Electronics,1,84.41,Central,Marketplace
+ORD-10465,2024-02-10,CUST-0150,Face Moisturizer,Beauty,1,26.06,East,Online
+ORD-10586,2024-02-10,CUST-0102,Backpack,Apparel,1,57.52,Central,Online
+ORD-10747,2024-02-10,CUST-0138,Wireless Mouse,Electronics,1,22.58,South,Mobile App
+ORD-11294,2024-02-11,CUST-0002,Smart Watch,Electronics,1,95.19,East,Online
+ORD-11143,2024-02-12,CUST-0107,Wireless Mouse,Electronics,1,26.35,Central,Online
+ORD-10405,2024-02-14,CUST-0023,Face Moisturizer,Beauty,1,27.92,North,Online
+ORD-10903,2024-02-14,CUST-0044,Coffee Maker,Home,1,80.74,South,Online
+ORD-11009,2024-02-14,CUST-0151,Storage Basket,Home,1,17.31,South,Online
+ORD-10733,2024-02-15,CUST-0142,Backpack,Apparel,2,59.95,North,Marketplace
+ORD-10017,2024-02-16,CUST-0107,Desk Lamp,Home,1,32.07,Central,Online
+ORD-10068,2024-02-17,CUST-0013,Sunscreen,Beauty,1,18.19,South,Online
+ORD-10783,2024-02-17,CUST-0078,Headphones,Electronics,1,66.21,East,Online
+ORD-11117,2024-02-18,CUST-0017,Wireless Mouse,Electronics,1,26.43,North,Mobile App
+ORD-11280,2024-02-18,CUST-0003,Coffee Maker,Home,1,72.41,East,Marketplace
+ORD-11124,2024-02-19,CUST-0016,Coffee Maker,Home,1,77.91,West,Marketplace
+ORD-10944,2024-02-20,CUST-0116,Backpack,Apparel,1,55.27,East,Marketplace
+ORD-10052,2024-02-21,CUST-0010,Smart Watch,Electronics,3,86.47,East,Online
+ORD-10261,2024-02-21,CUST-0163,Backpack,Apparel,2,56.46,North,Marketplace
+ORD-10447,2024-02-21,CUST-0004,Hair Dryer,Beauty,1,58.42,South,Mobile App
+ORD-10697,2024-02-21,CUST-0178,Desk Lamp,Home,2,36.22,South,Online
+ORD-10891,2024-02-21,CUST-0074,Face Moisturizer,Beauty,2,28.75,West,Mobile App
+ORD-11270,2024-02-22,CUST-0015,Running Shoes,Apparel,1,80.8,South,Mobile App
+ORD-10113,2024-02-24,CUST-0030,Smart Watch,Electronics,1,83.72,Central,Mobile App
+ORD-10546,2024-02-24,CUST-0155,Headphones,Electronics,1,55.84,Central,Online
+ORD-10826,2024-02-24,CUST-0008,Wireless Mouse,Electronics,1,23.47,Central,Marketplace
+ORD-10835,2024-02-24,CUST-0001,Skin Care Set,Beauty,2,44.81,West,Online
+ORD-11246,2024-02-24,CUST-0003,Storage Basket,Home,1,19.27,East,Marketplace
+ORD-11012,2024-02-25,CUST-0014,Sunscreen,Beauty,1,18.77,South,Online
+ORD-11115,2024-02-25,CUST-0137,Desk Lamp,Home,1,34.97,North,Online
+ORD-11322,2024-02-25,CUST-0006,Storage Basket,Home,3,17.63,North,Mobile App
+ORD-11278,2024-02-26,CUST-0009,Running Shoes,Apparel,1,84.14,East,Marketplace
+ORD-10267,2024-02-27,CUST-0011,Backpack,Apparel,1,56.87,East,Online
+ORD-10330,2024-02-27,CUST-0023,Throw Blanket,Home,2,37.67,North,Online
+ORD-10373,2024-02-27,CUST-0009,Hoodie,Apparel,2,53.05,East,Marketplace
+ORD-10706,2024-02-27,CUST-0157,Hair Dryer,Beauty,3,60.16,South,Mobile App
+ORD-10711,2024-02-27,CUST-0091,Skin Care Set,Beauty,2,47.86,Central,Mobile App
+ORD-10876,2024-02-27,CUST-0110,Smart Watch,Electronics,2,88.33,Central,Mobile App
+ORD-11448,2024-02-27,CUST-0008,Throw Blanket,Home,4,41.32,Central,Online
+ORD-10149,2024-02-28,CUST-0049,Running Shoes,Apparel,2,74.83,North,Marketplace
+ORD-10340,2024-02-28,CUST-0047,Desk Lamp,Home,3,37.35,North,Mobile App
+ORD-11022,2024-02-29,CUST-0179,Skin Care Set,Beauty,4,42.28,West,Marketplace
+ORD-11046,2024-02-29,CUST-0076,Running Shoes,Apparel,1,71.5,North,Online
+ORD-11013,2024-03-01,CUST-0018,Throw Blanket,Home,1,38.38,Central,Marketplace
+ORD-11148,2024-03-02,CUST-0029,Coffee Maker,Home,2,75.85,South,Mobile App
+ORD-11435,2024-03-02,CUST-0143,Headphones,Electronics,4,60.33,West,Online
+ORD-10420,2024-03-03,CUST-0101,Smart Watch,Electronics,1,83.26,North,Online
+ORD-10582,2024-03-03,CUST-0028,Backpack,Apparel,3,53.56,East,Mobile App
+ORD-10198,2024-03-04,CUST-0011,Storage Basket,Home,1,17.34,East,Mobile App
+ORD-10847,2024-03-05,CUST-0087,Face Moisturizer,Beauty,1,26.29,East,Mobile App
+ORD-10914,2024-03-05,CUST-0062,Smart Watch,Electronics,1,88.8,East,Online
+ORD-11176,2024-03-05,CUST-0009,Wireless Mouse,Electronics,1,21.23,East,Online
+ORD-11231,2024-03-05,CUST-0178,Backpack,Apparel,1,48.35,South,Mobile App
+ORD-11248,2024-03-05,CUST-0014,Hoodie,Apparel,1,45.16,South,Mobile App
+ORD-10086,2024-03-07,CUST-0010,Hair Dryer,Beauty,4,55.58,East,Online
+ORD-10689,2024-03-07,CUST-0074,Throw Blanket,Home,1,38.02,West,Online
+ORD-11252,2024-03-07,CUST-0030,Running Shoes,Apparel,2,80.26,Central,Marketplace
+ORD-10451,2024-03-08,CUST-0030,Coffee Maker,Home,1,80.93,Central,Online
+ORD-11395,2024-03-08,CUST-0073,Desk Lamp,Home,1,33.49,South,Online
+ORD-11399,2024-03-08,CUST-0137,Headphones,Electronics,1,63.74,North,Mobile App
+ORD-11160,2024-03-09,CUST-0180,Backpack,Apparel,1,53.19,North,Mobile App
+ORD-10287,2024-03-10,CUST-0033,Throw Blanket,Home,1,41.8,South,Online
+ORD-11391,2024-03-10,CUST-0014,Throw Blanket,Home,1,40.62,South,Online
+ORD-10807,2024-03-11,CUST-0174,Face Moisturizer,Beauty,3,28.11,South,Marketplace
+ORD-10259,2024-03-13,CUST-0030,Desk Lamp,Home,2,34.65,Central,Mobile App
+ORD-10639,2024-03-13,CUST-0033,Backpack,Apparel,1,52.39,South,Marketplace
+ORD-10463,2024-03-14,CUST-0013,Throw Blanket,Home,1,37.32,South,Marketplace
+ORD-10852,2024-03-14,CUST-0025,Backpack,Apparel,3,58.82,East,Online
+ORD-11426,2024-03-14,CUST-0023,Wireless Mouse,Electronics,1,21.92,North,Mobile App
+ORD-10070,2024-03-16,CUST-0019,T-shirt,Apparel,1,23.83,North,Mobile App
+ORD-10277,2024-03-16,CUST-0090,Storage Basket,Home,2,18.46,East,Mobile App
+ORD-10521,2024-03-16,CUST-0008,Bluetooth Speaker,Electronics,2,48.42,Central,Online
+ORD-10200,2024-03-17,CUST-0080,Smart Watch,Electronics,1,89.79,West,Mobile App
+ORD-10236,2024-03-17,CUST-0001,Desk Lamp,Home,1,32.97,West,Mobile App
+ORD-10336,2024-03-17,CUST-0143,Storage Basket,Home,1,21.22,West,Mobile App
+ORD-10453,2024-03-17,CUST-0107,Backpack,Apparel,1,57.02,Central,Mobile App
+ORD-10864,2024-03-17,CUST-0010,Running Shoes,Apparel,1,82.43,East,Mobile App
+ORD-11035,2024-03-17,CUST-0062,Headphones,Electronics,2,63.34,East,Online
+ORD-11125,2024-03-17,CUST-0149,Desk Lamp,Home,1,36.82,West,Mobile App
+ORD-10180,2024-03-20,CUST-0031,T-shirt,Apparel,3,23.31,East,Online
+ORD-10892,2024-03-20,CUST-0030,Skin Care Set,Beauty,1,45.14,Central,Online
+ORD-10280,2024-03-21,CUST-0139,Backpack,Apparel,1,58.61,Central,Mobile App
+ORD-10317,2024-03-21,CUST-0099,Hair Dryer,Beauty,1,59.97,Central,Marketplace
+ORD-11249,2024-03-21,CUST-0051,Running Shoes,Apparel,1,73.55,South,Mobile App
+ORD-10089,2024-03-22,CUST-0160,Smart Watch,Electronics,1,91.36,Central,Online
+ORD-10748,2024-03-22,CUST-0018,Headphones,Electronics,2,67.86,Central,Online
+ORD-10357,2024-03-23,CUST-0044,Headphones,Electronics,1,67.81,South,Online
+ORD-11350,2024-03-23,CUST-0180,Headphones,Electronics,1,69.21,North,Mobile App
+ORD-10326,2024-03-24,CUST-0141,Storage Basket,Home,1,21.17,East,Mobile App
+ORD-11307,2024-03-24,CUST-0064,Storage Basket,Home,4,19.21,East,Mobile App
+ORD-10162,2024-03-25,CUST-0085,Coffee Maker,Home,1,74.24,Central,Mobile App
+ORD-10172,2024-03-25,CUST-0153,Storage Basket,Home,1,20.64,South,Mobile App
+ORD-10504,2024-03-25,CUST-0017,Storage Basket,Home,1,20.16,North,Online
+ORD-11352,2024-03-25,CUST-0171,Sunscreen,Beauty,2,15.18,West,Mobile App
+ORD-11381,2024-03-25,CUST-0168,Face Moisturizer,Beauty,1,26.36,North,Online
+ORD-11181,2024-03-26,CUST-0026,Throw Blanket,Home,1,38.64,North,Mobile App
+ORD-10658,2024-03-28,CUST-0009,Wireless Mouse,Electronics,1,25.88,East,Marketplace
+ORD-11043,2024-03-28,CUST-0021,Throw Blanket,Home,3,42.83,West,Mobile App
+ORD-10994,2024-03-30,CUST-0138,Backpack,Apparel,1,59.89,South,Online
+ORD-11343,2024-03-30,CUST-0140,Wireless Mouse,Electronics,2,22.89,East,Mobile App
+ORD-11349,2024-03-30,CUST-0161,Throw Blanket,Home,1,37.55,Central,Mobile App
+ORD-10942,2024-03-31,CUST-0098,Throw Blanket,Home,1,37.12,Central,Online
+ORD-10399,2024-04-01,CUST-0016,Headphones,Electronics,2,65.39,West,Online
+ORD-11193,2024-04-01,CUST-0104,Coffee Maker,Home,2,72.26,East,Online
+ORD-11357,2024-04-01,CUST-0127,T-shirt,Apparel,3,24.0,North,Mobile App
+ORD-10982,2024-04-02,CUST-0098,Storage Basket,Home,1,19.01,Central,Online
+ORD-10319,2024-04-03,CUST-0141,Storage Basket,Home,1,19.37,East,Marketplace
+ORD-10812,2024-04-03,CUST-0057,Desk Lamp,Home,1,31.68,East,Online
+ORD-10856,2024-04-03,CUST-0023,Desk Lamp,Home,1,38.83,North,Mobile App
+ORD-11255,2024-04-03,CUST-0109,Skin Care Set,Beauty,1,42.31,North,Mobile App
+ORD-10291,2024-04-04,CUST-0025,Throw Blanket,Home,4,42.41,East,Online
+ORD-10374,2024-04-05,CUST-0030,Bluetooth Speaker,Electronics,3,54.59,Central,Marketplace
+ORD-10050,2024-04-06,CUST-0012,Wireless Mouse,Electronics,1,22.83,West,Online
+ORD-11230,2024-04-06,CUST-0002,Wireless Mouse,Electronics,2,26.32,East,Online
+ORD-10016,2024-04-07,CUST-0024,Wireless Mouse,Electronics,1,24.35,West,Mobile App
+ORD-10032,2024-04-07,CUST-0178,Wireless Mouse,Electronics,2,26.41,South,Marketplace
+ORD-10307,2024-04-08,CUST-0023,Backpack,Apparel,2,58.63,North,Marketplace
+ORD-11094,2024-04-08,CUST-0001,Running Shoes,Apparel,1,70.1,West,Mobile App
+ORD-11055,2024-04-09,CUST-0007,Coffee Maker,Home,1,75.25,East,Online
+ORD-11324,2024-04-09,CUST-0040,Smart Watch,Electronics,3,93.39,Central,Online
+ORD-11326,2024-04-09,CUST-0173,Bluetooth Speaker,Electronics,1,49.69,East,Online
+ORD-10567,2024-04-10,CUST-0143,Smart Watch,Electronics,2,96.45,West,Online
+ORD-10571,2024-04-10,CUST-0096,Hair Dryer,Beauty,3,52.79,South,Marketplace
+ORD-10732,2024-04-11,CUST-0174,Storage Basket,Home,2,20.01,South,Mobile App
+ORD-11397,2024-04-11,CUST-0082,Sunscreen,Beauty,3,15.08,North,Mobile App
+ORD-10205,2024-04-12,CUST-0094,Smart Watch,Electronics,1,99.55,North,Online
+ORD-10386,2024-04-12,CUST-0075,Bluetooth Speaker,Electronics,1,53.33,Central,Mobile App
+ORD-10660,2024-04-12,CUST-0015,Backpack,Apparel,1,56.33,South,Online
+ORD-10257,2024-04-14,CUST-0105,Desk Lamp,Home,1,33.4,South,Mobile App
+ORD-10528,2024-04-14,CUST-0131,Hoodie,Apparel,1,44.6,East,Mobile App
+ORD-10375,2024-04-15,CUST-0083,Backpack,Apparel,1,49.0,East,Online
+ORD-10502,2024-04-15,CUST-0023,Headphones,Electronics,1,58.39,North,Online
+ORD-10616,2024-04-15,CUST-0098,Running Shoes,Apparel,1,81.96,Central,Online
+ORD-10661,2024-04-15,CUST-0018,Desk Lamp,Home,1,33.3,Central,Online
+ORD-10051,2024-04-16,CUST-0007,Wireless Mouse,Electronics,3,21.34,East,Online
+ORD-10776,2024-04-16,CUST-0001,Backpack,Apparel,3,54.83,West,Online
+ORD-10886,2024-04-16,CUST-0018,Hoodie,Apparel,1,43.99,Central,Online
+ORD-11264,2024-04-16,CUST-0118,Coffee Maker,Home,2,69.19,Central,Mobile App
+ORD-10480,2024-04-19,CUST-0058,Smart Watch,Electronics,2,87.23,West,Online
+ORD-10225,2024-04-20,CUST-0091,Throw Blanket,Home,1,37.79,Central,Mobile App
+ORD-10384,2024-04-20,CUST-0158,Headphones,Electronics,1,67.74,North,Online
+ORD-10457,2024-04-20,CUST-0135,Coffee Maker,Home,1,75.64,Central,Mobile App
+ORD-10827,2024-04-22,CUST-0099,Wireless Mouse,Electronics,1,26.78,Central,Online
+ORD-11238,2024-04-22,CUST-0045,Desk Lamp,Home,1,36.73,East,Marketplace
+ORD-10062,2024-04-23,CUST-0026,Storage Basket,Home,1,19.81,North,Marketplace
+ORD-10111,2024-04-24,CUST-0012,Smart Watch,Electronics,1,85.74,West,Online
+ORD-10729,2024-04-24,CUST-0114,Backpack,Apparel,3,52.6,North,Mobile App
+ORD-10262,2024-04-25,CUST-0150,Wireless Mouse,Electronics,1,24.32,East,Mobile App
+ORD-10710,2024-04-25,CUST-0108,Smart Watch,Electronics,1,88.58,North,Online
+ORD-10912,2024-04-25,CUST-0157,Backpack,Apparel,1,57.21,South,Marketplace
+ORD-11075,2024-04-25,CUST-0110,Smart Watch,Electronics,2,81.18,Central,Mobile App
+ORD-10726,2024-04-26,CUST-0149,Wireless Mouse,Electronics,1,24.23,West,Marketplace
+ORD-11247,2024-04-26,CUST-0169,Desk Lamp,Home,1,35.48,South,Online
+ORD-11218,2024-04-27,CUST-0018,Throw Blanket,Home,1,39.53,Central,Online
+ORD-10174,2024-04-28,CUST-0093,Smart Watch,Electronics,1,96.05,Central,Marketplace
+ORD-10081,2024-04-30,CUST-0153,Desk Lamp,Home,2,35.63,South,Online
+ORD-11412,2024-04-30,CUST-0001,Running Shoes,Apparel,1,81.23,West,Mobile App
+ORD-10148,2024-05-01,CUST-0030,Hoodie,Apparel,1,48.74,Central,Mobile App
+ORD-10548,2024-05-02,CUST-0013,Desk Lamp,Home,1,31.69,South,Online
+ORD-10743,2024-05-02,CUST-0171,Throw Blanket,Home,3,46.65,West,Online
+ORD-10934,2024-05-02,CUST-0025,Coffee Maker,Home,1,77.82,East,Online
+ORD-11069,2024-05-02,CUST-0003,Hair Dryer,Beauty,2,57.28,East,Mobile App
+ORD-10271,2024-05-04,CUST-0021,Smart Watch,Electronics,2,83.3,West,Mobile App
+ORD-11401,2024-05-04,CUST-0127,Desk Lamp,Home,1,34.64,North,Mobile App
+ORD-11409,2024-05-04,CUST-0089,Bluetooth Speaker,Electronics,1,51.68,West,Online
+ORD-10461,2024-05-05,CUST-0151,Wireless Mouse,Electronics,1,26.64,South,Marketplace
+ORD-11052,2024-05-05,CUST-0015,Skin Care Set,Beauty,2,40.57,South,Online
+ORD-11305,2024-05-05,CUST-0143,Throw Blanket,Home,1,42.81,West,Online
+ORD-10494,2024-05-06,CUST-0028,Sunscreen,Beauty,1,18.04,East,Online
+ORD-10954,2024-05-06,CUST-0172,Hoodie,Apparel,4,45.31,North,Online
+ORD-11097,2024-05-06,CUST-0030,Smart Watch,Electronics,2,88.92,Central,Online
+ORD-11215,2024-05-06,CUST-0119,Headphones,Electronics,1,58.2,South,Online
+ORD-10072,2024-05-07,CUST-0055,Sunscreen,Beauty,1,17.41,West,Online
+ORD-10077,2024-05-07,CUST-0178,Smart Watch,Electronics,1,95.7,South,Online
+ORD-10334,2024-05-07,CUST-0151,Wireless Mouse,Electronics,1,24.02,South,Marketplace
+ORD-11341,2024-05-07,CUST-0030,Hoodie,Apparel,1,49.37,Central,Marketplace
+ORD-10801,2024-05-08,CUST-0049,T-shirt,Apparel,1,24.45,North,Online
+ORD-11133,2024-05-08,CUST-0130,Bluetooth Speaker,Electronics,1,52.86,North,Mobile App
+ORD-10085,2024-05-09,CUST-0148,Hair Dryer,Beauty,1,63.27,South,Mobile App
+ORD-10595,2024-05-09,CUST-0016,Coffee Maker,Home,2,79.57,West,Mobile App
+ORD-10655,2024-05-09,CUST-0076,Throw Blanket,Home,1,36.98,North,Mobile App
+ORD-11268,2024-05-09,CUST-0085,T-shirt,Apparel,1,19.73,Central,Online
+ORD-11220,2024-05-11,CUST-0052,Running Shoes,Apparel,3,75.16,East,Mobile App
+ORD-10387,2024-05-12,CUST-0086,Throw Blanket,Home,1,45.2,North,Online
+ORD-10996,2024-05-12,CUST-0007,Storage Basket,Home,3,17.46,East,Online
+ORD-11011,2024-05-13,CUST-0028,Headphones,Electronics,1,69.42,East,Marketplace
+ORD-11310,2024-05-13,CUST-0145,Bluetooth Speaker,Electronics,2,52.42,East,Online
+ORD-10094,2024-05-14,CUST-0031,Backpack,Apparel,1,53.24,East,Online
+ORD-10431,2024-05-14,CUST-0024,Headphones,Electronics,1,68.03,West,Online
+ORD-10841,2024-05-14,CUST-0072,Sunscreen,Beauty,2,18.99,South,Online
+ORD-11379,2024-05-15,CUST-0080,Headphones,Electronics,1,59.14,West,Online
+ORD-10359,2024-05-16,CUST-0176,Smart Watch,Electronics,1,81.02,Central,Online
+ORD-10166,2024-05-17,CUST-0082,Backpack,Apparel,3,48.79,North,Mobile App
+ORD-11091,2024-05-17,CUST-0015,Hoodie,Apparel,1,50.26,South,Mobile App
+ORD-10839,2024-05-18,CUST-0143,Headphones,Electronics,2,60.41,West,Mobile App
+ORD-10536,2024-05-19,CUST-0155,T-shirt,Apparel,2,19.68,Central,Online
+ORD-10804,2024-05-19,CUST-0028,Backpack,Apparel,2,55.68,East,Mobile App
+ORD-10265,2024-05-20,CUST-0021,Headphones,Electronics,1,58.45,West,Online
+ORD-10756,2024-05-20,CUST-0177,T-shirt,Apparel,1,21.92,North,Online
+ORD-11219,2024-05-21,CUST-0117,Smart Watch,Electronics,2,87.96,North,Online
+ORD-10858,2024-05-22,CUST-0171,Coffee Maker,Home,2,81.84,West,Marketplace
+ORD-10322,2024-05-23,CUST-0005,Coffee Maker,Home,1,73.25,North,Mobile App
+ORD-10441,2024-05-24,CUST-0024,Backpack,Apparel,2,49.38,West,Online
+ORD-10871,2024-05-24,CUST-0081,Coffee Maker,Home,1,83.24,East,Online
+ORD-11067,2024-05-24,CUST-0168,Hoodie,Apparel,1,43.93,North,Online
+ORD-10474,2024-05-26,CUST-0067,Running Shoes,Apparel,1,87.86,East,Online
+ORD-10770,2024-05-26,CUST-0048,Storage Basket,Home,1,19.6,South,Online
+ORD-10043,2024-05-27,CUST-0061,Headphones,Electronics,1,56.21,North,Online
+ORD-10313,2024-05-27,CUST-0054,Smart Watch,Electronics,1,95.33,Central,Online
+ORD-10332,2024-05-27,CUST-0136,Throw Blanket,Home,1,40.36,West,Online
+ORD-11392,2024-05-27,CUST-0125,Desk Lamp,Home,4,39.14,North,Online
+ORD-11127,2024-05-28,CUST-0003,Headphones,Electronics,2,62.45,East,Marketplace
+ORD-10110,2024-05-29,CUST-0104,Sunscreen,Beauty,2,16.73,East,Mobile App
+ORD-10516,2024-05-29,CUST-0023,Smart Watch,Electronics,1,81.02,North,Mobile App
+ORD-10760,2024-05-29,CUST-0100,Desk Lamp,Home,1,31.6,North,Online
+ORD-11060,2024-05-29,CUST-0111,Desk Lamp,Home,3,34.47,West,Mobile App
+ORD-11300,2024-05-29,CUST-0087,Storage Basket,Home,2,18.06,East,Online
+ORD-11377,2024-05-29,CUST-0087,Wireless Mouse,Electronics,1,22.65,East,Marketplace
+ORD-10473,2024-06-02,CUST-0122,Smart Watch,Electronics,1,94.75,South,Marketplace
+ORD-10581,2024-06-02,CUST-0178,Coffee Maker,Home,2,75.85,South,Online
+ORD-10563,2024-06-04,CUST-0176,Skin Care Set,Beauty,1,47.63,Central,Online
+ORD-10214,2024-06-05,CUST-0078,Running Shoes,Apparel,1,71.37,East,Marketplace
+ORD-11318,2024-06-05,CUST-0067,Storage Basket,Home,1,19.84,East,Mobile App
+ORD-11430,2024-06-05,CUST-0152,Hoodie,Apparel,3,53.48,Central,Mobile App
+ORD-10551,2024-06-06,CUST-0025,Hair Dryer,Beauty,2,59.91,East,Marketplace
+ORD-10594,2024-06-06,CUST-0088,Wireless Mouse,Electronics,3,22.77,West,Online
+ORD-10642,2024-06-07,CUST-0002,Throw Blanket,Home,1,41.31,East,Online
+ORD-11018,2024-06-07,CUST-0063,T-shirt,Apparel,1,23.71,South,Marketplace
+ORD-11200,2024-06-07,CUST-0009,Skin Care Set,Beauty,1,49.59,East,Online
+ORD-10978,2024-06-08,CUST-0102,Storage Basket,Home,1,17.84,Central,Marketplace
+ORD-11085,2024-06-08,CUST-0122,Sunscreen,Beauty,1,16.24,South,Mobile App
+ORD-10095,2024-06-09,CUST-0017,Running Shoes,Apparel,1,74.68,North,Online
+ORD-10314,2024-06-09,CUST-0106,Headphones,Electronics,1,61.43,East,Marketplace
+ORD-10554,2024-06-10,CUST-0155,Throw Blanket,Home,1,38.14,Central,Marketplace
+ORD-10539,2024-06-11,CUST-0091,Skin Care Set,Beauty,1,48.53,Central,Mobile App
+ORD-11355,2024-06-11,CUST-0130,Running Shoes,Apparel,2,80.59,North,Online
+ORD-10245,2024-06-12,CUST-0020,Headphones,Electronics,1,56.44,Central,Mobile App
+ORD-11128,2024-06-12,CUST-0028,Smart Watch,Electronics,1,79.94,East,Mobile App
+ORD-10003,2024-06-14,CUST-0118,Wireless Mouse,Electronics,1,25.3,Central,Marketplace
+ORD-11163,2024-06-14,CUST-0143,Headphones,Electronics,1,61.11,West,Online
+ORD-10824,2024-06-15,CUST-0132,Smart Watch,Electronics,1,89.15,South,Online
+ORD-10121,2024-06-16,CUST-0082,Sunscreen,Beauty,1,16.63,North,Mobile App
+ORD-10947,2024-06-16,CUST-0152,Coffee Maker,Home,1,68.2,Central,Marketplace
+ORD-10063,2024-06-17,CUST-0109,Throw Blanket,Home,1,37.43,North,Mobile App
+ORD-10023,2024-06-18,CUST-0006,Desk Lamp,Home,3,30.89,North,Mobile App
+ORD-10499,2024-06-18,CUST-0026,Storage Basket,Home,1,20.37,North,Marketplace
+ORD-10073,2024-06-20,CUST-0132,Backpack,Apparel,1,59.26,South,Online
+ORD-11152,2024-06-20,CUST-0162,Headphones,Electronics,1,55.78,Central,Online
+ORD-10738,2024-06-21,CUST-0020,Running Shoes,Apparel,4,77.54,Central,Online
+ORD-10785,2024-06-22,CUST-0135,Headphones,Electronics,1,65.53,Central,Online
+ORD-10767,2024-06-23,CUST-0070,Sunscreen,Beauty,1,18.48,Central,Mobile App
+ORD-10208,2024-06-24,CUST-0001,Desk Lamp,Home,1,35.7,West,Online
+ORD-10902,2024-06-24,CUST-0156,Desk Lamp,Home,1,31.05,North,Marketplace
+ORD-11006,2024-06-24,CUST-0115,Skin Care Set,Beauty,1,46.5,South,Mobile App
+ORD-11071,2024-06-24,CUST-0003,Face Moisturizer,Beauty,1,24.7,East,Online
+ORD-10911,2024-06-25,CUST-0106,Backpack,Apparel,2,50.23,East,Marketplace
+ORD-10327,2024-06-26,CUST-0119,Wireless Mouse,Electronics,1,23.93,South,Mobile App
+ORD-10898,2024-06-26,CUST-0005,Throw Blanket,Home,1,45.93,North,Online
+ORD-10952,2024-06-26,CUST-0140,Bluetooth Speaker,Electronics,1,48.59,East,Online
+ORD-11129,2024-06-26,CUST-0058,Smart Watch,Electronics,1,84.55,West,Online
+ORD-10365,2024-06-27,CUST-0073,Throw Blanket,Home,1,37.35,South,Marketplace
+ORD-10104,2024-06-28,CUST-0006,Storage Basket,Home,1,20.98,North,Mobile App
+ORD-11421,2024-06-28,CUST-0022,Bluetooth Speaker,Electronics,1,45.77,West,Mobile App
+ORD-11443,2024-06-30,CUST-0012,Hair Dryer,Beauty,1,63.83,West,Online
+ORD-10112,2024-07-01,CUST-0071,Skin Care Set,Beauty,1,45.63,South,Online
+ORD-10379,2024-07-01,CUST-0045,Wireless Mouse,Electronics,2,24.9,East,Online
+ORD-10404,2024-07-01,CUST-0156,Sunscreen,Beauty,1,17.06,North,Online
+ORD-10698,2024-07-01,CUST-0034,Headphones,Electronics,1,62.61,Central,Online
+ORD-11180,2024-07-01,CUST-0149,Skin Care Set,Beauty,1,45.47,West,Mobile App
+ORD-11250,2024-07-01,CUST-0072,Hoodie,Apparel,1,53.33,South,Marketplace
+ORD-10618,2024-07-02,CUST-0006,T-shirt,Apparel,1,21.75,North,Online
+ORD-10731,2024-07-02,CUST-0024,Coffee Maker,Home,1,68.64,West,Mobile App
+ORD-10137,2024-07-03,CUST-0019,Coffee Maker,Home,1,66.91,North,Online
+ORD-10216,2024-07-05,CUST-0130,Hair Dryer,Beauty,1,62.07,North,Mobile App
+ORD-10218,2024-07-06,CUST-0010,Hoodie,Apparel,4,47.78,East,Online
+ORD-10108,2024-07-07,CUST-0077,Wireless Mouse,Electronics,1,25.6,East,Online
+ORD-11311,2024-07-07,CUST-0130,Bluetooth Speaker,Electronics,1,52.47,North,Mobile App
+ORD-10659,2024-07-08,CUST-0054,Desk Lamp,Home,1,34.89,Central,Online
+ORD-11084,2024-07-08,CUST-0167,Throw Blanket,Home,1,46.51,East,Mobile App
+ORD-10673,2024-07-09,CUST-0007,Bluetooth Speaker,Electronics,2,54.16,East,Online
+ORD-10460,2024-07-10,CUST-0167,Hoodie,Apparel,1,49.35,East,Mobile App
+ORD-11206,2024-07-10,CUST-0014,Bluetooth Speaker,Electronics,1,49.62,South,Mobile App
+ORD-10021,2024-07-11,CUST-0056,T-shirt,Apparel,2,21.95,North,Mobile App
+ORD-10796,2024-07-11,CUST-0064,Throw Blanket,Home,1,45.03,East,Online
+ORD-10972,2024-07-11,CUST-0009,T-shirt,Apparel,1,22.72,East,Mobile App
+ORD-11304,2024-07-11,CUST-0176,Smart Watch,Electronics,2,99.21,Central,Online
+ORD-11364,2024-07-12,CUST-0113,Running Shoes,Apparel,2,87.19,West,Mobile App
+ORD-10602,2024-07-13,CUST-0074,Sunscreen,Beauty,1,18.45,West,Online
+ORD-10179,2024-07-14,CUST-0072,Headphones,Electronics,1,64.03,South,Online
+ORD-10274,2024-07-14,CUST-0030,Wireless Mouse,Electronics,2,24.21,Central,Online
+ORD-10542,2024-07-14,CUST-0131,Wireless Mouse,Electronics,1,26.62,East,Online
+ORD-10989,2024-07-14,CUST-0135,Throw Blanket,Home,2,45.69,Central,Marketplace
+ORD-10520,2024-07-15,CUST-0013,Running Shoes,Apparel,1,71.79,South,Mobile App
+ORD-10870,2024-07-15,CUST-0014,T-shirt,Apparel,1,19.8,South,Online
+ORD-11361,2024-07-15,CUST-0120,Hoodie,Apparel,2,44.52,South,Online
+ORD-10607,2024-07-16,CUST-0176,Running Shoes,Apparel,1,70.79,Central,Marketplace
+ORD-11001,2024-07-16,CUST-0038,Wireless Mouse,Electronics,4,22.39,East,Mobile App
+ORD-10651,2024-07-17,CUST-0016,Headphones,Electronics,1,67.71,West,Online
+ORD-10806,2024-07-17,CUST-0010,Storage Basket,Home,1,18.5,East,Online
+ORD-11054,2024-07-17,CUST-0004,Throw Blanket,Home,1,44.28,South,Mobile App
+ORD-10320,2024-07-18,CUST-0021,Bluetooth Speaker,Electronics,1,52.13,West,Online
+ORD-10370,2024-07-18,CUST-0004,Throw Blanket,Home,1,41.66,South,Mobile App
+ORD-10609,2024-07-18,CUST-0010,Bluetooth Speaker,Electronics,1,45.12,East,Mobile App
+ORD-10737,2024-07-18,CUST-0064,Bluetooth Speaker,Electronics,1,45.99,East,Online
+ORD-10777,2024-07-18,CUST-0027,Hoodie,Apparel,1,49.22,West,Marketplace
+ORD-10907,2024-07-18,CUST-0010,Hair Dryer,Beauty,1,53.95,East,Online
+ORD-11228,2024-07-18,CUST-0023,Storage Basket,Home,3,19.62,North,Online
+ORD-11387,2024-07-18,CUST-0082,Smart Watch,Electronics,2,86.03,North,Marketplace
+ORD-10676,2024-07-19,CUST-0138,Storage Basket,Home,1,17.91,South,Mobile App
+ORD-10492,2024-07-20,CUST-0101,Sunscreen,Beauty,2,18.46,North,Mobile App
+ORD-11184,2024-07-20,CUST-0087,Smart Watch,Electronics,2,93.05,East,Online
+ORD-10297,2024-07-22,CUST-0160,Backpack,Apparel,1,53.51,Central,Online
+ORD-10338,2024-07-22,CUST-0016,Smart Watch,Electronics,1,90.89,West,Online
+ORD-10018,2024-07-23,CUST-0174,Coffee Maker,Home,1,73.39,South,Online
+ORD-10278,2024-07-24,CUST-0075,Storage Basket,Home,1,18.19,Central,Online
+ORD-10928,2024-07-25,CUST-0011,Throw Blanket,Home,1,41.74,East,Online
+ORD-11321,2024-07-25,CUST-0003,T-shirt,Apparel,1,22.23,East,Online
+ORD-10065,2024-07-27,CUST-0058,Wireless Mouse,Electronics,1,22.32,West,Online
+ORD-10275,2024-07-27,CUST-0087,Backpack,Apparel,1,55.56,East,Online
+ORD-11203,2024-07-28,CUST-0075,Desk Lamp,Home,2,32.5,Central,Marketplace
+ORD-10228,2024-07-29,CUST-0029,Bluetooth Speaker,Electronics,1,47.28,South,Mobile App
+ORD-10926,2024-07-29,CUST-0158,Backpack,Apparel,1,56.82,North,Marketplace
+ORD-11157,2024-07-29,CUST-0043,Backpack,Apparel,1,49.37,West,Online
+ORD-11344,2024-07-30,CUST-0043,Coffee Maker,Home,1,82.06,West,Online
+ORD-10569,2024-07-31,CUST-0157,Running Shoes,Apparel,1,76.93,South,Mobile App
+ORD-10638,2024-07-31,CUST-0174,Running Shoes,Apparel,1,75.94,South,Marketplace
+ORD-10823,2024-07-31,CUST-0126,Storage Basket,Home,1,20.68,East,Marketplace
+ORD-10965,2024-07-31,CUST-0017,Hoodie,Apparel,3,49.65,North,Marketplace
+ORD-10650,2024-08-01,CUST-0147,Running Shoes,Apparel,1,80.74,West,Mobile App
+ORD-10789,2024-08-01,CUST-0018,Headphones,Electronics,3,68.35,Central,Mobile App
+ORD-10900,2024-08-01,CUST-0078,Skin Care Set,Beauty,1,48.36,East,Online
+ORD-10916,2024-08-02,CUST-0118,Backpack,Apparel,1,56.98,Central,Online
+ORD-10084,2024-08-04,CUST-0037,Coffee Maker,Home,3,67.03,West,Online
+ORD-11076,2024-08-05,CUST-0025,Desk Lamp,Home,1,36.31,East,Online
+ORD-11205,2024-08-05,CUST-0043,Hoodie,Apparel,1,52.41,West,Online
+ORD-11284,2024-08-05,CUST-0010,Headphones,Electronics,1,54.73,East,Online
+ORD-10258,2024-08-06,CUST-0020,Throw Blanket,Home,1,41.91,Central,Mobile App
+ORD-10529,2024-08-06,CUST-0135,Bluetooth Speaker,Electronics,4,49.21,Central,Online
+ORD-11198,2024-08-06,CUST-0016,Hair Dryer,Beauty,1,55.88,West,Mobile App
+ORD-11371,2024-08-06,CUST-0124,Wireless Mouse,Electronics,1,23.69,West,Marketplace
+ORD-10124,2024-08-08,CUST-0142,Throw Blanket,Home,1,41.94,North,Online
+ORD-10484,2024-08-08,CUST-0087,Coffee Maker,Home,1,66.06,East,Online
+ORD-10575,2024-08-08,CUST-0041,Bluetooth Speaker,Electronics,1,53.78,North,Marketplace
+ORD-10712,2024-08-08,CUST-0118,Desk Lamp,Home,1,32.15,Central,Marketplace
+ORD-10079,2024-08-09,CUST-0089,T-shirt,Apparel,3,23.68,West,Marketplace
+ORD-11431,2024-08-09,CUST-0007,Bluetooth Speaker,Electronics,1,45.75,East,Marketplace
+ORD-10323,2024-08-10,CUST-0032,Coffee Maker,Home,3,82.31,Central,Online
+ORD-10589,2024-08-11,CUST-0055,Wireless Mouse,Electronics,1,25.83,West,Mobile App
+ORD-10830,2024-08-12,CUST-0018,Hair Dryer,Beauty,2,52.0,Central,Online
+ORD-10842,2024-08-12,CUST-0125,Storage Basket,Home,1,19.74,North,Online
+ORD-11199,2024-08-12,CUST-0029,Bluetooth Speaker,Electronics,1,51.77,South,Online
+ORD-10312,2024-08-13,CUST-0129,Smart Watch,Electronics,2,82.32,North,Marketplace
+ORD-10351,2024-08-13,CUST-0003,Bluetooth Speaker,Electronics,1,48.52,East,Mobile App
+ORD-11258,2024-08-13,CUST-0009,Storage Basket,Home,1,20.25,East,Mobile App
+ORD-11283,2024-08-13,CUST-0010,Running Shoes,Apparel,2,84.37,East,Online
+ORD-11382,2024-08-13,CUST-0102,Headphones,Electronics,2,58.38,Central,Mobile App
+ORD-10150,2024-08-14,CUST-0028,Bluetooth Speaker,Electronics,1,54.24,East,Online
+ORD-11188,2024-08-14,CUST-0008,Wireless Mouse,Electronics,1,23.31,Central,Mobile App
+ORD-11221,2024-08-14,CUST-0110,Smart Watch,Electronics,2,90.74,Central,Marketplace
+ORD-10308,2024-08-15,CUST-0165,Hoodie,Apparel,1,44.8,West,Online
+ORD-10834,2024-08-15,CUST-0142,Headphones,Electronics,1,68.8,North,Marketplace
+ORD-11137,2024-08-15,CUST-0039,T-shirt,Apparel,1,24.41,North,Mobile App
+ORD-10769,2024-08-16,CUST-0154,Desk Lamp,Home,1,35.26,East,Mobile App
+ORD-10497,2024-08-17,CUST-0174,Wireless Mouse,Electronics,4,22.71,South,Online
+ORD-10686,2024-08-17,CUST-0062,Hoodie,Apparel,1,46.59,East,Online
+ORD-10846,2024-08-17,CUST-0069,Wireless Mouse,Electronics,2,26.7,North,Marketplace
+ORD-11025,2024-08-18,CUST-0077,Backpack,Apparel,1,57.45,East,Online
+ORD-10817,2024-08-19,CUST-0010,Backpack,Apparel,2,57.67,East,Mobile App
+ORD-11254,2024-08-19,CUST-0152,Wireless Mouse,Electronics,1,25.78,Central,Marketplace
+ORD-10787,2024-08-20,CUST-0027,Smart Watch,Electronics,2,88.02,West,Marketplace
+ORD-10561,2024-08-21,CUST-0065,Bluetooth Speaker,Electronics,1,43.21,South,Mobile App
+ORD-10234,2024-08-22,CUST-0150,Storage Basket,Home,1,20.38,East,Mobile App
+ORD-10918,2024-08-22,CUST-0124,Running Shoes,Apparel,1,75.49,West,Marketplace
+ORD-10973,2024-08-22,CUST-0133,Coffee Maker,Home,2,75.81,South,Marketplace
+ORD-11437,2024-08-22,CUST-0004,Wireless Mouse,Electronics,1,25.69,South,Online
+ORD-10173,2024-08-23,CUST-0022,Bluetooth Speaker,Electronics,1,54.73,West,Marketplace
+ORD-10343,2024-08-23,CUST-0118,Sunscreen,Beauty,1,18.26,Central,Online
+ORD-10577,2024-08-23,CUST-0080,Sunscreen,Beauty,2,15.94,West,Online
+ORD-10757,2024-08-23,CUST-0146,Headphones,Electronics,2,67.16,Central,Online
+ORD-10878,2024-08-23,CUST-0010,Wireless Mouse,Electronics,1,25.95,East,Online
+ORD-10306,2024-08-24,CUST-0069,Storage Basket,Home,1,20.37,North,Mobile App
+ORD-10687,2024-08-24,CUST-0071,Hair Dryer,Beauty,1,51.43,South,Online
+ORD-11286,2024-08-24,CUST-0110,Storage Basket,Home,2,18.16,Central,Online
+ORD-10187,2024-08-25,CUST-0069,Desk Lamp,Home,1,35.51,North,Online
+ORD-10424,2024-08-25,CUST-0106,Running Shoes,Apparel,2,76.83,East,Online
+ORD-10933,2024-08-26,CUST-0129,Hoodie,Apparel,1,51.19,North,Online
+ORD-11296,2024-08-26,CUST-0001,Coffee Maker,Home,1,77.27,West,Mobile App
+ORD-10763,2024-08-27,CUST-0012,Hoodie,Apparel,1,47.16,West,Online
+ORD-10814,2024-08-27,CUST-0122,Hoodie,Apparel,1,48.27,South,Online
+ORD-10302,2024-08-28,CUST-0123,Storage Basket,Home,3,19.25,East,Online
+ORD-11408,2024-08-30,CUST-0146,Bluetooth Speaker,Electronics,2,45.87,Central,Online
+ORD-10831,2024-08-31,CUST-0083,Desk Lamp,Home,2,32.95,East,Marketplace
+ORD-10881,2024-08-31,CUST-0095,Wireless Mouse,Electronics,1,22.84,East,Marketplace
+ORD-11233,2024-08-31,CUST-0058,Wireless Mouse,Electronics,1,25.85,West,Online
+ORD-10253,2024-09-02,CUST-0162,Backpack,Apparel,1,58.98,Central,Mobile App
+ORD-11192,2024-09-02,CUST-0078,Throw Blanket,Home,1,44.91,East,Marketplace
+ORD-11378,2024-09-02,CUST-0057,Desk Lamp,Home,1,37.43,East,Mobile App
+ORD-10685,2024-09-03,CUST-0080,Smart Watch,Electronics,1,95.65,West,Online
+ORD-10011,2024-09-04,CUST-0062,Hoodie,Apparel,1,51.19,East,Online
+ORD-10116,2024-09-04,CUST-0023,Throw Blanket,Home,1,46.01,North,Mobile App
+ORD-10281,2024-09-04,CUST-0073,Smart Watch,Electronics,1,81.48,South,Online
+ORD-10798,2024-09-04,CUST-0086,Hair Dryer,Beauty,3,60.21,North,Mobile App
+ORD-10058,2024-09-05,CUST-0162,Hair Dryer,Beauty,2,54.2,Central,Online
+ORD-11051,2024-09-05,CUST-0020,Sunscreen,Beauty,1,18.21,Central,Mobile App
+ORD-10026,2024-09-07,CUST-0028,Smart Watch,Electronics,1,91.07,East,Mobile App
+ORD-10646,2024-09-08,CUST-0180,Storage Basket,Home,1,20.44,North,Mobile App
+ORD-10518,2024-09-09,CUST-0118,Headphones,Electronics,1,68.76,Central,Marketplace
+ORD-10868,2024-09-09,CUST-0119,Face Moisturizer,Beauty,1,29.78,South,Mobile App
+ORD-11345,2024-09-09,CUST-0126,Bluetooth Speaker,Electronics,1,49.44,East,Online
+ORD-10251,2024-09-10,CUST-0088,Coffee Maker,Home,1,67.54,West,Online
+ORD-10636,2024-09-10,CUST-0071,Hair Dryer,Beauty,1,61.63,South,Online
+ORD-10910,2024-09-10,CUST-0092,Hair Dryer,Beauty,3,52.45,North,Online
+ORD-10793,2024-09-11,CUST-0023,Skin Care Set,Beauty,2,48.44,North,Marketplace
+ORD-10118,2024-09-12,CUST-0042,Wireless Mouse,Electronics,1,23.83,South,Mobile App
+ORD-11244,2024-09-12,CUST-0175,Smart Watch,Electronics,1,94.67,South,Online
+ORD-11359,2024-09-12,CUST-0020,Running Shoes,Apparel,1,81.22,Central,Marketplace
+ORD-10455,2024-09-13,CUST-0012,Skin Care Set,Beauty,1,47.18,West,Mobile App
+ORD-11281,2024-09-13,CUST-0130,Backpack,Apparel,1,58.52,North,Online
+ORD-10695,2024-09-15,CUST-0138,T-shirt,Apparel,1,20.85,South,Mobile App
+ORD-11140,2024-09-15,CUST-0054,Backpack,Apparel,1,56.08,Central,Online
+ORD-11257,2024-09-15,CUST-0146,Bluetooth Speaker,Electronics,3,49.36,Central,Marketplace
+ORD-11309,2024-09-15,CUST-0167,Coffee Maker,Home,3,69.52,East,Online
+ORD-10899,2024-09-16,CUST-0086,Throw Blanket,Home,1,39.37,North,Online
+ORD-11078,2024-09-16,CUST-0170,Sunscreen,Beauty,1,17.1,North,Online
+ORD-10736,2024-09-17,CUST-0020,T-shirt,Apparel,2,22.0,Central,Online
+ORD-11026,2024-09-17,CUST-0023,Desk Lamp,Home,2,38.32,North,Mobile App
+ORD-10015,2024-09-19,CUST-0143,Desk Lamp,Home,1,31.52,West,Online
+ORD-10381,2024-09-19,CUST-0081,Desk Lamp,Home,1,36.74,East,Marketplace
+ORD-11000,2024-09-19,CUST-0056,Throw Blanket,Home,2,46.49,North,Mobile App
+ORD-10074,2024-09-20,CUST-0021,T-shirt,Apparel,1,20.22,West,Online
+ORD-10645,2024-09-20,CUST-0048,Sunscreen,Beauty,1,16.77,South,Online
+ORD-11236,2024-09-20,CUST-0008,Coffee Maker,Home,1,79.84,Central,Mobile App
+ORD-11057,2024-09-21,CUST-0096,Wireless Mouse,Electronics,1,23.93,South,Online
+ORD-10122,2024-09-23,CUST-0177,Coffee Maker,Home,2,74.07,North,Online
+ORD-11279,2024-09-23,CUST-0017,Coffee Maker,Home,1,80.08,North,Online
+ORD-11386,2024-09-23,CUST-0029,Headphones,Electronics,1,63.81,South,Mobile App
+ORD-10161,2024-09-25,CUST-0077,Hoodie,Apparel,1,44.84,East,Online
+ORD-11010,2024-09-25,CUST-0131,Headphones,Electronics,2,54.71,East,Marketplace
+ORD-11306,2024-09-26,CUST-0023,Headphones,Electronics,1,58.26,North,Online
+ORD-10117,2024-09-27,CUST-0179,Wireless Mouse,Electronics,1,25.22,West,Marketplace
+ORD-11253,2024-09-27,CUST-0049,Hoodie,Apparel,3,51.52,North,Marketplace
+ORD-10368,2024-09-28,CUST-0019,Coffee Maker,Home,1,71.73,North,Online
+ORD-10413,2024-09-28,CUST-0015,Bluetooth Speaker,Electronics,2,54.86,South,Mobile App
+ORD-10921,2024-09-28,CUST-0174,T-shirt,Apparel,1,22.11,South,Mobile App
+ORD-10450,2024-09-29,CUST-0016,Throw Blanket,Home,2,38.12,West,Mobile App
+ORD-10517,2024-09-29,CUST-0042,Bluetooth Speaker,Electronics,3,47.1,South,Online
+ORD-11282,2024-09-29,CUST-0117,Coffee Maker,Home,1,80.25,North,Online
+ORD-10901,2024-09-30,CUST-0004,Hoodie,Apparel,1,50.48,South,Marketplace
+ORD-11411,2024-10-01,CUST-0180,Headphones,Electronics,1,59.92,North,Mobile App
+ORD-10862,2024-10-03,CUST-0111,Bluetooth Speaker,Electronics,2,49.88,West,Mobile App
+ORD-10446,2024-10-04,CUST-0042,Backpack,Apparel,1,58.87,South,Mobile App
+ORD-10984,2024-10-04,CUST-0057,T-shirt,Apparel,1,21.85,East,Mobile App
+ORD-11045,2024-10-05,CUST-0007,Headphones,Electronics,1,64.81,East,Online
+ORD-10668,2024-10-06,CUST-0015,Coffee Maker,Home,2,66.82,South,Online
+ORD-10889,2024-10-06,CUST-0025,Smart Watch,Electronics,1,99.02,East,Mobile App
+ORD-11182,2024-10-06,CUST-0144,Storage Basket,Home,2,20.4,South,Mobile App
+ORD-10974,2024-10-07,CUST-0018,Storage Basket,Home,1,18.35,Central,Mobile App
+ORD-10476,2024-10-08,CUST-0003,T-shirt,Apparel,2,23.58,East,Online
+ORD-10861,2024-10-09,CUST-0019,Bluetooth Speaker,Electronics,3,52.38,North,Online
+ORD-10904,2024-10-10,CUST-0116,Headphones,Electronics,1,62.6,East,Online
+ORD-11093,2024-10-10,CUST-0175,Face Moisturizer,Beauty,3,24.85,South,Online
+ORD-10392,2024-10-11,CUST-0159,Headphones,Electronics,1,54.65,West,Mobile App
+ORD-11065,2024-10-13,CUST-0041,T-shirt,Apparel,2,22.26,North,Online
+ORD-10241,2024-10-14,CUST-0019,Hair Dryer,Beauty,1,60.99,North,Mobile App
+ORD-10597,2024-10-14,CUST-0111,Storage Basket,Home,1,17.07,West,Mobile App
+ORD-10843,2024-10-14,CUST-0171,Wireless Mouse,Electronics,2,25.47,West,Online
+ORD-11028,2024-10-16,CUST-0011,Sunscreen,Beauty,1,16.57,East,Online
+ORD-11119,2024-10-16,CUST-0029,Headphones,Electronics,3,62.58,South,Online
+ORD-10857,2024-10-17,CUST-0004,Throw Blanket,Home,1,39.42,South,Online
+ORD-10691,2024-10-18,CUST-0025,Bluetooth Speaker,Electronics,1,54.82,East,Online
+ORD-10959,2024-10-19,CUST-0020,Headphones,Electronics,1,64.59,Central,Marketplace
+ORD-11209,2024-10-19,CUST-0045,Desk Lamp,Home,1,33.74,East,Mobile App
+ORD-11323,2024-10-19,CUST-0015,Bluetooth Speaker,Electronics,2,47.6,South,Marketplace
+ORD-10768,2024-10-20,CUST-0159,Desk Lamp,Home,1,37.63,West,Online
+ORD-10988,2024-10-20,CUST-0130,Hoodie,Apparel,1,47.78,North,Mobile App
+ORD-10254,2024-10-22,CUST-0030,Wireless Mouse,Electronics,1,21.53,Central,Online
+ORD-10472,2024-10-22,CUST-0008,Wireless Mouse,Electronics,1,21.2,Central,Marketplace
+ORD-10744,2024-10-22,CUST-0094,Coffee Maker,Home,1,78.79,North,Online
+ORD-10790,2024-10-22,CUST-0071,Face Moisturizer,Beauty,3,27.55,South,Online
+ORD-11004,2024-10-23,CUST-0138,Hair Dryer,Beauty,1,59.92,South,Mobile App
+ORD-11208,2024-10-23,CUST-0029,Running Shoes,Apparel,1,71.62,South,Online
+ORD-10151,2024-10-24,CUST-0020,Hoodie,Apparel,1,45.99,Central,Marketplace
+ORD-10199,2024-10-24,CUST-0119,Hoodie,Apparel,1,46.87,South,Online
+ORD-10667,2024-10-24,CUST-0149,Hoodie,Apparel,1,47.71,West,Mobile App
+ORD-10613,2024-10-27,CUST-0127,Skin Care Set,Beauty,1,41.4,North,Mobile App
+ORD-11116,2024-10-27,CUST-0037,Throw Blanket,Home,1,44.7,West,Online
+ORD-10653,2024-10-28,CUST-0111,Headphones,Electronics,1,63.81,West,Online
+ORD-10923,2024-10-28,CUST-0019,Running Shoes,Apparel,2,77.61,North,Mobile App
+ORD-10128,2024-10-29,CUST-0147,Wireless Mouse,Electronics,1,22.09,West,Mobile App
+ORD-10272,2024-10-29,CUST-0115,Headphones,Electronics,1,68.2,South,Online
+ORD-10475,2024-10-29,CUST-0035,Desk Lamp,Home,2,31.95,South,Marketplace
+ORD-10662,2024-10-29,CUST-0008,Headphones,Electronics,2,55.08,Central,Online
+ORD-11245,2024-10-29,CUST-0156,Skin Care Set,Beauty,2,48.39,North,Online
+ORD-10435,2024-10-30,CUST-0082,Storage Basket,Home,2,19.54,North,Mobile App
+ORD-11082,2024-10-31,CUST-0146,Wireless Mouse,Electronics,1,21.65,Central,Online
+ORD-11107,2024-10-31,CUST-0097,T-shirt,Apparel,1,24.23,West,Online
+ORD-10209,2024-11-01,CUST-0153,Headphones,Electronics,2,75.45,South,Online
+ORD-10514,2024-11-01,CUST-0017,Headphones,Electronics,1,76.63,North,Online
+ORD-10256,2024-11-02,CUST-0119,Hoodie,Apparel,1,52.79,South,Online
+ORD-10423,2024-11-02,CUST-0112,Storage Basket,Home,1,22.15,West,Mobile App
+ORD-10637,2024-11-03,CUST-0111,Headphones,Electronics,2,77.3,West,Mobile App
+ORD-10371,2024-11-04,CUST-0141,Sunscreen,Beauty,1,19.88,East,Marketplace
+ORD-10503,2024-11-04,CUST-0004,Smart Watch,Electronics,1,92.97,South,Online
+ORD-10087,2024-11-06,CUST-0019,Storage Basket,Home,1,23.25,North,Marketplace
+ORD-10739,2024-11-06,CUST-0002,Skin Care Set,Beauty,1,53.26,East,Online
+ORD-10318,2024-11-07,CUST-0002,Throw Blanket,Home,3,47.47,East,Online
+ORD-10482,2024-11-07,CUST-0136,Hair Dryer,Beauty,1,74.0,West,Mobile App
+ORD-10493,2024-11-07,CUST-0072,Coffee Maker,Home,1,91.04,South,Marketplace
+ORD-10568,2024-11-07,CUST-0059,Backpack,Apparel,1,68.07,West,Online
+ORD-10741,2024-11-07,CUST-0071,Running Shoes,Apparel,1,97.67,South,Online
+ORD-11225,2024-11-07,CUST-0062,Running Shoes,Apparel,1,85.68,East,Mobile App
+ORD-10512,2024-11-08,CUST-0017,Desk Lamp,Home,2,37.67,North,Online
+ORD-10937,2024-11-08,CUST-0079,Smart Watch,Electronics,1,109.17,North,Marketplace
+ORD-10130,2024-11-09,CUST-0001,Backpack,Apparel,1,64.32,West,Mobile App
+ORD-10350,2024-11-09,CUST-0090,Smart Watch,Electronics,1,109.48,East,Mobile App
+ORD-10419,2024-11-09,CUST-0137,Sunscreen,Beauty,2,20.58,North,Online
+ORD-10829,2024-11-10,CUST-0011,Sunscreen,Beauty,1,19.73,East,Online
+ORD-11020,2024-11-10,CUST-0097,Backpack,Apparel,1,69.01,West,Online
+ORD-11301,2024-11-10,CUST-0027,Face Moisturizer,Beauty,1,33.65,West,Mobile App
+ORD-10076,2024-11-11,CUST-0013,Headphones,Electronics,1,64.2,South,Mobile App
+ORD-10311,2024-11-11,CUST-0113,Throw Blanket,Home,1,51.06,West,Online
+ORD-10362,2024-11-11,CUST-0036,Desk Lamp,Home,1,43.53,North,Online
+ORD-10987,2024-11-11,CUST-0054,Headphones,Electronics,1,75.83,Central,Mobile App
+ORD-11336,2024-11-11,CUST-0149,Hair Dryer,Beauty,2,72.49,West,Online
+ORD-10100,2024-11-13,CUST-0113,Skin Care Set,Beauty,1,52.13,West,Mobile App
+ORD-10382,2024-11-13,CUST-0167,Hair Dryer,Beauty,1,60.56,East,Online
+ORD-10464,2024-11-13,CUST-0171,Skin Care Set,Beauty,1,47.82,West,Online
+ORD-10092,2024-11-14,CUST-0010,Storage Basket,Home,2,21.25,East,Marketplace
+ORD-10219,2024-11-14,CUST-0082,Throw Blanket,Home,1,51.89,North,Marketplace
+ORD-10930,2024-11-14,CUST-0157,Backpack,Apparel,2,65.91,South,Online
+ORD-10945,2024-11-16,CUST-0159,Bluetooth Speaker,Electronics,1,55.83,West,Mobile App
+ORD-11021,2024-11-16,CUST-0005,Backpack,Apparel,4,59.55,North,Marketplace
+ORD-10880,2024-11-17,CUST-0030,Headphones,Electronics,2,77.8,Central,Online
+ORD-11172,2024-11-18,CUST-0170,Smart Watch,Electronics,2,91.11,North,Online
+ORD-10119,2024-11-19,CUST-0158,Smart Watch,Electronics,2,94.78,North,Online
+ORD-10220,2024-11-19,CUST-0155,Bluetooth Speaker,Electronics,1,52.91,Central,Marketplace
+ORD-11168,2024-11-19,CUST-0024,Bluetooth Speaker,Electronics,1,54.08,West,Online
+ORD-11121,2024-11-20,CUST-0027,Wireless Mouse,Electronics,1,27.45,West,Online
+ORD-10445,2024-11-22,CUST-0113,Headphones,Electronics,1,70.94,West,Marketplace
+ORD-10576,2024-11-22,CUST-0012,Coffee Maker,Home,2,88.38,West,Online
+ORD-10990,2024-11-22,CUST-0084,Wireless Mouse,Electronics,1,26.48,East,Marketplace
+ORD-10971,2024-11-23,CUST-0016,Coffee Maker,Home,1,82.08,West,Mobile App
+ORD-10223,2024-11-24,CUST-0178,Desk Lamp,Home,2,43.21,South,Online
+ORD-10369,2024-11-24,CUST-0130,Smart Watch,Electronics,1,92.17,North,Mobile App
+ORD-10207,2024-11-27,CUST-0016,Desk Lamp,Home,1,44.63,West,Online
+ORD-10583,2024-11-27,CUST-0156,Smart Watch,Electronics,1,108.47,North,Mobile App
+ORD-10968,2024-11-27,CUST-0007,Smart Watch,Electronics,1,94.98,East,Mobile App
+ORD-11320,2024-11-27,CUST-0150,Bluetooth Speaker,Electronics,1,57.41,East,Online
+ORD-11139,2024-11-28,CUST-0168,T-shirt,Apparel,1,25.67,North,Online
+ORD-11164,2024-11-28,CUST-0013,Face Moisturizer,Beauty,1,35.18,South,Online
+ORD-10299,2024-11-29,CUST-0167,Smart Watch,Electronics,1,105.66,East,Mobile App
+ORD-10352,2024-11-29,CUST-0112,Running Shoes,Apparel,1,90.02,West,Marketplace
+ORD-10562,2024-11-29,CUST-0172,Headphones,Electronics,2,74.12,North,Online
+ORD-10752,2024-11-30,CUST-0007,Desk Lamp,Home,2,40.03,East,Mobile App
+ORD-10389,2024-12-01,CUST-0055,Running Shoes,Apparel,1,85.73,West,Online
+ORD-11088,2024-12-02,CUST-0024,Skin Care Set,Beauty,1,47.8,West,Online
+ORD-11099,2024-12-03,CUST-0019,Coffee Maker,Home,3,94.92,North,Online
+ORD-10545,2024-12-04,CUST-0053,Hair Dryer,Beauty,1,67.97,Central,Mobile App
+ORD-10894,2024-12-04,CUST-0083,Smart Watch,Electronics,1,91.1,East,Mobile App
+ORD-10920,2024-12-04,CUST-0112,Hoodie,Apparel,1,54.16,West,Mobile App
+ORD-11242,2024-12-04,CUST-0120,Throw Blanket,Home,1,45.87,South,Marketplace
+ORD-10022,2024-12-05,CUST-0167,Running Shoes,Apparel,1,82.16,East,Marketplace
+ORD-10309,2024-12-06,CUST-0145,Throw Blanket,Home,1,48.9,East,Online
+ORD-10874,2024-12-07,CUST-0070,Skin Care Set,Beauty,1,51.03,Central,Marketplace
+ORD-10950,2024-12-08,CUST-0092,Bluetooth Speaker,Electronics,1,57.53,North,Online
+ORD-10980,2024-12-08,CUST-0013,Running Shoes,Apparel,1,82.79,South,Online
+ORD-10213,2024-12-09,CUST-0169,Face Moisturizer,Beauty,2,30.03,South,Mobile App
+ORD-10678,2024-12-09,CUST-0077,Smart Watch,Electronics,1,109.42,East,Mobile App
+ORD-10430,2024-12-10,CUST-0056,Face Moisturizer,Beauty,1,36.02,North,Marketplace
+ORD-10438,2024-12-10,CUST-0129,Throw Blanket,Home,1,49.09,North,Marketplace
+ORD-11014,2024-12-10,CUST-0029,Headphones,Electronics,2,71.99,South,Mobile App
+ORD-11087,2024-12-10,CUST-0114,Headphones,Electronics,2,65.36,North,Online
+ORD-10437,2024-12-11,CUST-0052,Storage Basket,Home,1,20.77,East,Online
+ORD-10477,2024-12-12,CUST-0170,Hoodie,Apparel,1,61.13,North,Online
+ORD-10929,2024-12-12,CUST-0117,Hoodie,Apparel,1,59.11,North,Mobile App
+ORD-10157,2024-12-14,CUST-0103,Backpack,Apparel,1,54.88,North,Online
+ORD-11162,2024-12-14,CUST-0174,Sunscreen,Beauty,2,20.33,South,Online
+ORD-10020,2024-12-15,CUST-0039,Storage Basket,Home,2,19.87,North,Marketplace
+ORD-10458,2024-12-15,CUST-0023,Desk Lamp,Home,2,36.25,North,Online
+ORD-11105,2024-12-15,CUST-0151,Smart Watch,Electronics,1,95.47,South,Mobile App
+ORD-11348,2024-12-15,CUST-0173,Storage Basket,Home,1,23.27,East,Marketplace
+ORD-10719,2024-12-16,CUST-0071,Storage Basket,Home,2,20.17,South,Marketplace
+ORD-10825,2024-12-16,CUST-0086,Smart Watch,Electronics,1,112.13,North,Mobile App
+ORD-10097,2024-12-17,CUST-0002,Running Shoes,Apparel,1,84.91,East,Mobile App
+ORD-10349,2024-12-17,CUST-0017,Wireless Mouse,Electronics,2,25.29,North,Online
+ORD-11041,2024-12-17,CUST-0084,Hoodie,Apparel,1,51.12,East,Online
+ORD-10372,2024-12-19,CUST-0090,T-shirt,Apparel,1,25.48,East,Marketplace
+ORD-11100,2024-12-19,CUST-0127,Backpack,Apparel,2,59.53,North,Online
+ORD-11295,2024-12-19,CUST-0137,Storage Basket,Home,1,22.37,North,Online
+ORD-11327,2024-12-19,CUST-0098,T-shirt,Apparel,1,24.83,Central,Online
+ORD-10761,2024-12-20,CUST-0171,Coffee Maker,Home,1,82.67,West,Marketplace
+ORD-11290,2024-12-20,CUST-0016,Desk Lamp,Home,1,37.43,West,Online
+ORD-10644,2024-12-21,CUST-0106,Hair Dryer,Beauty,2,62.59,East,Mobile App
+ORD-11388,2024-12-21,CUST-0098,Running Shoes,Apparel,1,90.29,Central,Online
+ORD-10909,2024-12-22,CUST-0007,Running Shoes,Apparel,1,91.71,East,Mobile App
+ORD-11156,2024-12-22,CUST-0126,Hair Dryer,Beauty,2,63.29,East,Mobile App
+ORD-10009,2024-12-23,CUST-0020,Smart Watch,Electronics,1,108.84,Central,Mobile App
+ORD-10098,2024-12-24,CUST-0119,Headphones,Electronics,1,76.26,South,Mobile App
+ORD-10558,2024-12-24,CUST-0025,Storage Basket,Home,2,19.28,East,Mobile App
+ORD-10654,2024-12-24,CUST-0115,Hoodie,Apparel,1,59.23,South,Online
+ORD-10754,2024-12-24,CUST-0103,Coffee Maker,Home,3,82.47,North,Online
+ORD-10837,2024-12-24,CUST-0153,Storage Basket,Home,1,22.85,South,Mobile App
+ORD-10957,2024-12-25,CUST-0103,Hair Dryer,Beauty,1,65.65,North,Mobile App
+ORD-10377,2024-12-26,CUST-0100,Headphones,Electronics,1,79.0,North,Online
+ORD-10411,2024-12-26,CUST-0105,Storage Basket,Home,1,20.19,South,Online
+ORD-11090,2024-12-26,CUST-0055,Headphones,Electronics,1,66.07,West,Mobile App
+ORD-10215,2024-12-27,CUST-0075,T-shirt,Apparel,1,27.38,Central,Online
+ORD-10358,2024-12-27,CUST-0093,Throw Blanket,Home,1,51.76,Central,Mobile App
+ORD-10720,2024-12-27,CUST-0027,Headphones,Electronics,1,68.89,West,Online
+ORD-11195,2024-12-27,CUST-0093,Headphones,Electronics,1,78.73,Central,Mobile App
+ORD-10882,2024-12-28,CUST-0011,T-shirt,Apparel,1,26.71,East,Mobile App
+ORD-10201,2024-12-29,CUST-0081,Throw Blanket,Home,1,43.63,East,Mobile App
+ORD-10850,2024-12-29,CUST-0159,Bluetooth Speaker,Electronics,1,58.38,West,Marketplace
+ORD-11289,2024-12-29,CUST-0018,Headphones,Electronics,2,70.5,Central,Mobile App
+ORD-11363,2024-12-29,CUST-0030,Desk Lamp,Home,1,35.6,Central,Mobile App
+ORD-10222,2024-12-30,CUST-0152,Throw Blanket,Home,2,47.48,Central,Online
+ORD-11302,2024-12-30,CUST-0113,Coffee Maker,Home,2,91.18,West,Online
+ORD-11439,2024-12-30,CUST-0165,Skin Care Set,Beauty,1,54.25,West,Marketplace
+ORD-10681,2024-12-31,CUST-0057,Wireless Mouse,Electronics,1,28.07,East,Online
+ORD-11183,2024-12-31,CUST-0134,Storage Basket,Home,2,20.6,West,Online
+ORD-11423,2024-12-31,CUST-0150,Face Moisturizer,Beauty,1,33.67,East,Online
+ORD-10230,2025-01-01,CUST-0125,Wireless Mouse,Electronics,1,24.32,North,Mobile App
+ORD-10394,2025-01-01,CUST-0071,Coffee Maker,Home,2,69.58,South,Online
+ORD-10788,2025-01-01,CUST-0115,Wireless Mouse,Electronics,1,22.05,South,Online
+ORD-10555,2025-01-02,CUST-0171,Hair Dryer,Beauty,1,61.05,West,Online
+ORD-10854,2025-01-02,CUST-0045,Desk Lamp,Home,2,32.59,East,Online
+ORD-11154,2025-01-02,CUST-0101,Coffee Maker,Home,1,67.22,North,Marketplace
+ORD-10147,2025-01-03,CUST-0013,T-shirt,Apparel,2,21.7,South,Online
+ORD-11380,2025-01-03,CUST-0075,Coffee Maker,Home,3,82.87,Central,Mobile App
+ORD-10284,2025-01-04,CUST-0076,Coffee Maker,Home,1,79.39,North,Online
+ORD-11155,2025-01-04,CUST-0109,T-shirt,Apparel,1,20.32,North,Mobile App
+ORD-10407,2025-01-05,CUST-0154,Coffee Maker,Home,1,68.07,East,Marketplace
+ORD-10887,2025-01-06,CUST-0163,Bluetooth Speaker,Electronics,1,53.26,North,Mobile App
+ORD-10252,2025-01-07,CUST-0004,Coffee Maker,Home,2,74.13,South,Online
+ORD-10740,2025-01-07,CUST-0058,Desk Lamp,Home,2,37.93,West,Marketplace
+ORD-11059,2025-01-08,CUST-0075,Throw Blanket,Home,1,45.69,Central,Mobile App
+ORD-11126,2025-01-08,CUST-0070,Coffee Maker,Home,2,69.3,Central,Online
+ORD-10167,2025-01-09,CUST-0078,Backpack,Apparel,1,55.22,East,Mobile App
+ORD-10725,2025-01-09,CUST-0145,Coffee Maker,Home,3,83.75,East,Online
+ORD-11224,2025-01-10,CUST-0156,Bluetooth Speaker,Electronics,2,47.6,North,Online
+ORD-10093,2025-01-11,CUST-0098,Desk Lamp,Home,1,34.43,Central,Mobile App
+ORD-10634,2025-01-11,CUST-0062,Running Shoes,Apparel,1,78.25,East,Marketplace
+ORD-10675,2025-01-11,CUST-0010,Face Moisturizer,Beauty,1,27.12,East,Marketplace
+ORD-10247,2025-01-12,CUST-0089,Bluetooth Speaker,Electronics,1,50.56,West,Mobile App
+ORD-10469,2025-01-12,CUST-0107,Running Shoes,Apparel,3,73.92,Central,Online
+ORD-10833,2025-01-12,CUST-0018,Smart Watch,Electronics,1,82.11,Central,Online
+ORD-11432,2025-01-12,CUST-0148,Sunscreen,Beauty,2,15.42,South,Online
+ORD-11194,2025-01-13,CUST-0138,Wireless Mouse,Electronics,1,21.93,South,Online
+ORD-11365,2025-01-13,CUST-0137,Desk Lamp,Home,1,37.9,North,Online
+ORD-10670,2025-01-14,CUST-0135,Backpack,Apparel,1,50.67,Central,Marketplace
+ORD-11120,2025-01-14,CUST-0144,Desk Lamp,Home,1,38.28,South,Online
+ORD-11297,2025-01-14,CUST-0097,Headphones,Electronics,3,57.01,West,Marketplace
+ORD-10553,2025-01-15,CUST-0109,Hair Dryer,Beauty,2,55.05,North,Online
+ORD-10283,2025-01-17,CUST-0128,Bluetooth Speaker,Electronics,1,52.73,South,Mobile App
+ORD-10345,2025-01-17,CUST-0141,Wireless Mouse,Electronics,3,25.24,East,Online
+ORD-10341,2025-01-18,CUST-0145,Wireless Mouse,Electronics,1,23.64,East,Online
+ORD-10621,2025-01-18,CUST-0168,Wireless Mouse,Electronics,1,25.38,North,Online
+ORD-10402,2025-01-20,CUST-0094,Desk Lamp,Home,1,31.65,North,Mobile App
+ORD-10580,2025-01-21,CUST-0149,Hair Dryer,Beauty,1,57.36,West,Online
+ORD-10292,2025-01-22,CUST-0142,Desk Lamp,Home,3,30.97,North,Marketplace
+ORD-11095,2025-01-22,CUST-0027,Sunscreen,Beauty,2,16.01,West,Online
+ORD-11266,2025-01-22,CUST-0117,Bluetooth Speaker,Electronics,3,44.68,North,Marketplace
+ORD-10125,2025-01-23,CUST-0119,Coffee Maker,Home,1,69.62,South,Online
+ORD-10415,2025-01-23,CUST-0028,Headphones,Electronics,1,67.93,East,Online
+ORD-10532,2025-01-23,CUST-0113,Sunscreen,Beauty,1,15.45,West,Online
+ORD-10610,2025-01-23,CUST-0027,Headphones,Electronics,4,60.83,West,Mobile App
+ORD-10625,2025-01-24,CUST-0135,Headphones,Electronics,2,65.61,Central,Mobile App
+ORD-10715,2025-01-24,CUST-0007,Headphones,Electronics,2,61.09,East,Mobile App
+ORD-11141,2025-01-25,CUST-0131,Skin Care Set,Beauty,1,43.23,East,Mobile App
+ORD-11265,2025-01-25,CUST-0154,Smart Watch,Electronics,1,90.36,East,Marketplace
+ORD-11339,2025-01-25,CUST-0029,Bluetooth Speaker,Electronics,2,45.65,South,Mobile App
+ORD-10007,2025-01-26,CUST-0173,Hoodie,Apparel,1,46.41,East,Mobile App
+ORD-10538,2025-01-26,CUST-0141,T-shirt,Apparel,1,20.31,East,Online
+ORD-10030,2025-01-27,CUST-0007,Headphones,Electronics,2,58.57,East,Marketplace
+ORD-10534,2025-01-28,CUST-0138,Bluetooth Speaker,Electronics,1,50.53,South,Mobile App
+ORD-10684,2025-01-29,CUST-0125,Desk Lamp,Home,1,38.16,North,Online
+ORD-11101,2025-01-29,CUST-0006,Throw Blanket,Home,1,40.96,North,Mobile App
+ORD-11145,2025-01-29,CUST-0023,Running Shoes,Apparel,1,70.09,North,Online
+ORD-10129,2025-01-30,CUST-0179,Hair Dryer,Beauty,2,53.44,West,Online
+ORD-10061,2025-01-31,CUST-0014,Running Shoes,Apparel,3,73.08,South,Marketplace
+ORD-10380,2025-01-31,CUST-0081,Backpack,Apparel,2,60.42,East,Online
+ORD-10772,2025-01-31,CUST-0077,Sunscreen,Beauty,1,15.34,East,Marketplace
+ORD-10773,2025-01-31,CUST-0133,Desk Lamp,Home,1,36.81,South,Mobile App
+ORD-11122,2025-01-31,CUST-0015,Face Moisturizer,Beauty,2,24.91,South,Online
+ORD-10647,2025-02-01,CUST-0105,Running Shoes,Apparel,1,88.39,South,Online
+ORD-11008,2025-02-01,CUST-0018,Face Moisturizer,Beauty,1,26.09,Central,Online
+ORD-10953,2025-02-02,CUST-0005,Throw Blanket,Home,1,43.94,North,Online
+ORD-10877,2025-02-03,CUST-0046,T-shirt,Apparel,1,19.91,Central,Marketplace
+ORD-10574,2025-02-04,CUST-0168,T-shirt,Apparel,1,22.41,North,Mobile App
+ORD-10897,2025-02-04,CUST-0151,Wireless Mouse,Electronics,2,22.05,South,Marketplace
+ORD-10995,2025-02-04,CUST-0028,Coffee Maker,Home,2,69.29,East,Mobile App
+ORD-10088,2025-02-05,CUST-0009,Headphones,Electronics,1,66.47,East,Mobile App
+ORD-10395,2025-02-05,CUST-0110,Face Moisturizer,Beauty,2,26.84,Central,Marketplace
+ORD-11147,2025-02-05,CUST-0059,Wireless Mouse,Electronics,1,22.56,West,Marketplace
+ORD-10171,2025-02-06,CUST-0014,Bluetooth Speaker,Electronics,1,47.71,South,Marketplace
+ORD-10819,2025-02-06,CUST-0031,Throw Blanket,Home,3,39.26,East,Online
+ORD-10860,2025-02-06,CUST-0018,Wireless Mouse,Electronics,1,21.2,Central,Online
+ORD-11130,2025-02-06,CUST-0005,Skin Care Set,Beauty,1,44.08,North,Online
+ORD-11229,2025-02-06,CUST-0156,Smart Watch,Electronics,1,93.75,North,Online
+ORD-10102,2025-02-09,CUST-0053,Backpack,Apparel,2,53.46,Central,Mobile App
+ORD-10531,2025-02-09,CUST-0173,Hoodie,Apparel,1,52.27,East,Online
+ORD-10505,2025-02-10,CUST-0016,T-shirt,Apparel,1,20.84,West,Mobile App
+ORD-10549,2025-02-10,CUST-0084,Smart Watch,Electronics,1,96.34,East,Marketplace
+ORD-10603,2025-02-10,CUST-0095,Smart Watch,Electronics,1,78.85,East,Online
+ORD-10778,2025-02-10,CUST-0132,Hoodie,Apparel,1,48.37,South,Marketplace
+ORD-10160,2025-02-11,CUST-0030,Headphones,Electronics,1,61.32,Central,Mobile App
+ORD-11237,2025-02-11,CUST-0099,Throw Blanket,Home,2,39.94,Central,Online
+ORD-11360,2025-02-11,CUST-0053,Backpack,Apparel,1,51.78,Central,Marketplace
+ORD-11287,2025-02-12,CUST-0135,Coffee Maker,Home,1,67.66,Central,Marketplace
+ORD-11429,2025-02-12,CUST-0093,T-shirt,Apparel,1,19.96,Central,Online
+ORD-11330,2025-02-13,CUST-0120,Backpack,Apparel,2,55.22,South,Mobile App
+ORD-10821,2025-02-14,CUST-0152,Smart Watch,Electronics,4,96.28,Central,Mobile App
+ORD-11217,2025-02-14,CUST-0150,Backpack,Apparel,2,47.78,East,Online
+ORD-11272,2025-02-14,CUST-0134,Bluetooth Speaker,Electronics,1,54.43,West,Mobile App
+ORD-10152,2025-02-15,CUST-0146,Backpack,Apparel,1,54.19,Central,Mobile App
+ORD-11149,2025-02-15,CUST-0121,T-shirt,Apparel,1,21.5,West,Mobile App
+ORD-10109,2025-02-16,CUST-0025,Skin Care Set,Beauty,4,46.28,East,Online
+ORD-10132,2025-02-16,CUST-0010,Bluetooth Speaker,Electronics,1,45.87,East,Online
+ORD-10816,2025-02-16,CUST-0021,Sunscreen,Beauty,1,15.47,West,Online
+ORD-10367,2025-02-17,CUST-0118,Sunscreen,Beauty,2,17.79,Central,Mobile App
+ORD-10888,2025-02-17,CUST-0028,Coffee Maker,Home,1,69.23,East,Mobile App
+ORD-10462,2025-02-18,CUST-0130,Backpack,Apparel,1,55.45,North,Mobile App
+ORD-10755,2025-02-18,CUST-0058,Wireless Mouse,Electronics,1,25.01,West,Online
+ORD-11259,2025-02-20,CUST-0078,Throw Blanket,Home,2,44.19,East,Marketplace
+ORD-10163,2025-02-21,CUST-0180,Hair Dryer,Beauty,1,57.66,North,Marketplace
+ORD-10033,2025-02-23,CUST-0032,Throw Blanket,Home,3,39.18,Central,Online
+ORD-10488,2025-02-23,CUST-0154,Coffee Maker,Home,1,81.64,East,Online
+ORD-10541,2025-02-25,CUST-0030,Sunscreen,Beauty,1,16.3,Central,Mobile App
+ORD-10614,2025-02-25,CUST-0130,Headphones,Electronics,3,60.84,North,Online
+ORD-10115,2025-02-27,CUST-0153,Smart Watch,Electronics,1,86.59,South,Mobile App
+ORD-10269,2025-02-27,CUST-0106,Running Shoes,Apparel,1,86.12,East,Online
+ORD-10360,2025-02-27,CUST-0100,Bluetooth Speaker,Electronics,1,52.67,North,Online
+ORD-10041,2025-02-28,CUST-0021,Hoodie,Apparel,2,44.65,West,Online
+ORD-11042,2025-02-28,CUST-0079,Headphones,Electronics,1,68.01,North,Online
+ORD-11073,2025-02-28,CUST-0142,Hair Dryer,Beauty,2,61.77,North,Online
+ORD-11329,2025-03-01,CUST-0009,Wireless Mouse,Electronics,1,25.98,East,Marketplace
+ORD-10249,2025-03-02,CUST-0048,Headphones,Electronics,1,66.82,South,Marketplace
+ORD-10714,2025-03-02,CUST-0007,Running Shoes,Apparel,1,72.97,East,Online
+ORD-10822,2025-03-02,CUST-0095,Throw Blanket,Home,1,40.94,East,Marketplace
+ORD-10039,2025-03-04,CUST-0171,Bluetooth Speaker,Electronics,1,51.73,West,Mobile App
+ORD-10439,2025-03-04,CUST-0160,Throw Blanket,Home,2,46.8,Central,Marketplace
+ORD-10794,2025-03-04,CUST-0021,Running Shoes,Apparel,1,74.5,West,Marketplace
+ORD-10053,2025-03-05,CUST-0134,Throw Blanket,Home,1,46.63,West,Online
+ORD-10135,2025-03-05,CUST-0140,T-shirt,Apparel,1,21.76,East,Marketplace
+ORD-10560,2025-03-05,CUST-0074,Hoodie,Apparel,1,52.17,West,Online
+ORD-11110,2025-03-05,CUST-0127,Running Shoes,Apparel,1,88.06,North,Mobile App
+ORD-11428,2025-03-05,CUST-0048,Coffee Maker,Home,1,78.56,South,Online
+ORD-10963,2025-03-06,CUST-0135,Headphones,Electronics,1,59.77,Central,Marketplace
+ORD-10217,2025-03-07,CUST-0020,Storage Basket,Home,2,17.02,Central,Online
+ORD-10366,2025-03-07,CUST-0087,T-shirt,Apparel,1,21.65,East,Marketplace
+ORD-10027,2025-03-08,CUST-0063,Headphones,Electronics,1,65.3,South,Marketplace
+ORD-11131,2025-03-08,CUST-0010,Face Moisturizer,Beauty,1,26.89,East,Mobile App
+ORD-10290,2025-03-09,CUST-0121,Backpack,Apparel,1,53.49,West,Mobile App
+ORD-10396,2025-03-09,CUST-0150,Headphones,Electronics,1,55.82,East,Marketplace
+ORD-10665,2025-03-09,CUST-0043,Running Shoes,Apparel,1,71.85,West,Online
+ORD-10784,2025-03-09,CUST-0165,Desk Lamp,Home,1,33.25,West,Online
+ORD-10448,2025-03-11,CUST-0105,Coffee Maker,Home,1,66.11,South,Mobile App
+ORD-10905,2025-03-11,CUST-0006,Hair Dryer,Beauty,1,54.71,North,Online
+ORD-11405,2025-03-12,CUST-0019,Throw Blanket,Home,1,40.45,North,Online
+ORD-11034,2025-03-13,CUST-0073,Coffee Maker,Home,1,73.19,South,Online
+ORD-10080,2025-03-14,CUST-0003,Smart Watch,Electronics,1,95.01,East,Marketplace
+ORD-10194,2025-03-14,CUST-0014,Wireless Mouse,Electronics,1,21.81,South,Online
+ORD-10388,2025-03-14,CUST-0116,Wireless Mouse,Electronics,2,26.79,East,Online
+ORD-10716,2025-03-15,CUST-0015,Hair Dryer,Beauty,1,61.09,South,Marketplace
+ORD-10867,2025-03-15,CUST-0018,Backpack,Apparel,1,49.07,Central,Marketplace
+ORD-11053,2025-03-15,CUST-0108,Backpack,Apparel,1,57.22,North,Mobile App
+ORD-10145,2025-03-16,CUST-0027,Skin Care Set,Beauty,1,50.92,West,Marketplace
+ORD-10156,2025-03-16,CUST-0071,Desk Lamp,Home,1,33.05,South,Mobile App
+ORD-10186,2025-03-16,CUST-0116,Bluetooth Speaker,Electronics,1,52.89,East,Online
+ORD-10019,2025-03-17,CUST-0012,Backpack,Apparel,1,55.8,West,Marketplace
+ORD-10233,2025-03-17,CUST-0084,T-shirt,Apparel,2,23.64,East,Online
+ORD-10316,2025-03-17,CUST-0052,Bluetooth Speaker,Electronics,1,47.53,East,Mobile App
+ORD-11201,2025-03-17,CUST-0005,Bluetooth Speaker,Electronics,1,44.03,North,Online
+ORD-11177,2025-03-19,CUST-0135,Throw Blanket,Home,1,43.75,Central,Online
+ORD-10176,2025-03-21,CUST-0019,Bluetooth Speaker,Electronics,2,43.27,North,Marketplace
+ORD-10869,2025-03-25,CUST-0007,Throw Blanket,Home,3,41.64,East,Marketplace
+ORD-10844,2025-03-26,CUST-0084,Hair Dryer,Beauty,3,51.28,East,Marketplace
+ORD-10845,2025-03-26,CUST-0138,Skin Care Set,Beauty,1,50.16,South,Mobile App
+ORD-10206,2025-03-31,CUST-0027,Skin Care Set,Beauty,2,41.25,West,Mobile App
+ORD-10288,2025-03-31,CUST-0028,Smart Watch,Electronics,1,80.75,East,Online
+ORD-10449,2025-03-31,CUST-0010,Backpack,Apparel,1,60.32,East,Mobile App
+ORD-10303,2025-04-01,CUST-0179,T-shirt,Apparel,1,22.58,West,Marketplace
+ORD-11441,2025-04-01,CUST-0100,T-shirt,Apparel,1,20.18,North,Mobile App
+ORD-10106,2025-04-02,CUST-0110,Running Shoes,Apparel,1,78.36,Central,Mobile App
+ORD-10282,2025-04-02,CUST-0012,Sunscreen,Beauty,2,16.2,West,Online
+ORD-10500,2025-04-02,CUST-0130,Storage Basket,Home,1,20.73,North,Online
+ORD-10742,2025-04-02,CUST-0174,T-shirt,Apparel,1,23.23,South,Online
+ORD-10750,2025-04-02,CUST-0040,Headphones,Electronics,1,60.57,Central,Marketplace
+ORD-10998,2025-04-02,CUST-0113,Sunscreen,Beauty,2,18.08,West,Online
+ORD-11038,2025-04-02,CUST-0016,Bluetooth Speaker,Electronics,1,50.14,West,Marketplace
+ORD-11362,2025-04-02,CUST-0104,Bluetooth Speaker,Electronics,1,43.87,East,Mobile App
+ORD-10495,2025-04-03,CUST-0016,Wireless Mouse,Electronics,1,23.05,West,Marketplace
+ORD-10544,2025-04-03,CUST-0010,T-shirt,Apparel,2,22.05,East,Online
+ORD-11303,2025-04-03,CUST-0067,T-shirt,Apparel,2,21.54,East,Marketplace
+ORD-10107,2025-04-05,CUST-0150,Storage Basket,Home,1,18.48,East,Mobile App
+ORD-10466,2025-04-06,CUST-0161,Desk Lamp,Home,2,37.41,Central,Mobile App
+ORD-10961,2025-04-06,CUST-0074,Desk Lamp,Home,1,37.81,West,Online
+ORD-11089,2025-04-07,CUST-0111,Hoodie,Apparel,1,43.47,West,Mobile App
+ORD-11135,2025-04-07,CUST-0070,Running Shoes,Apparel,1,80.63,Central,Online
+ORD-10170,2025-04-08,CUST-0006,Backpack,Apparel,1,55.31,North,Online
+ORD-10421,2025-04-08,CUST-0064,Sunscreen,Beauty,2,16.18,East,Online
+ORD-11436,2025-04-08,CUST-0149,Hair Dryer,Beauty,1,62.55,West,Online
+ORD-10141,2025-04-11,CUST-0030,Hoodie,Apparel,1,46.85,Central,Online
+ORD-10507,2025-04-11,CUST-0011,Headphones,Electronics,1,68.24,East,Mobile App
+ORD-11404,2025-04-11,CUST-0011,Hoodie,Apparel,3,43.24,East,Marketplace
+ORD-10013,2025-04-12,CUST-0005,Face Moisturizer,Beauty,1,26.28,North,Mobile App
+ORD-10509,2025-04-12,CUST-0137,Backpack,Apparel,1,55.8,North,Marketplace
+ORD-10919,2025-04-12,CUST-0021,Storage Basket,Home,1,17.97,West,Online
+ORD-11050,2025-04-12,CUST-0085,Coffee Maker,Home,1,66.76,Central,Mobile App
+ORD-10239,2025-04-13,CUST-0007,Sunscreen,Beauty,3,18.57,East,Online
+ORD-10764,2025-04-16,CUST-0138,Backpack,Apparel,1,50.85,South,Online
+ORD-11396,2025-04-16,CUST-0125,Hair Dryer,Beauty,1,59.62,North,Online
+ORD-10414,2025-04-17,CUST-0104,Running Shoes,Apparel,2,84.99,East,Online
+ORD-10442,2025-04-17,CUST-0074,Running Shoes,Apparel,1,71.04,West,Online
+ORD-11015,2025-04-18,CUST-0097,Bluetooth Speaker,Electronics,2,43.93,West,Online
+ORD-10047,2025-04-19,CUST-0010,Storage Basket,Home,1,19.77,East,Mobile App
+ORD-10895,2025-04-19,CUST-0010,Hoodie,Apparel,1,46.56,East,Marketplace
+ORD-10941,2025-04-19,CUST-0112,Storage Basket,Home,1,18.84,West,Mobile App
+ORD-10159,2025-04-20,CUST-0114,T-shirt,Apparel,1,23.11,North,Mobile App
+ORD-10243,2025-04-22,CUST-0172,Headphones,Electronics,1,64.24,North,Mobile App
+ORD-10416,2025-04-22,CUST-0038,Headphones,Electronics,1,63.06,East,Online
+ORD-10127,2025-04-23,CUST-0105,Headphones,Electronics,1,60.86,South,Mobile App
+ORD-11109,2025-04-24,CUST-0138,Face Moisturizer,Beauty,1,29.9,South,Online
+ORD-10004,2025-04-26,CUST-0173,Wireless Mouse,Electronics,1,24.47,East,Mobile App
+ORD-10078,2025-04-26,CUST-0066,Desk Lamp,Home,1,34.22,West,Marketplace
+ORD-10133,2025-04-26,CUST-0005,Backpack,Apparel,2,55.77,North,Online
+ORD-10211,2025-04-28,CUST-0119,Headphones,Electronics,1,57.9,South,Online
+ORD-10273,2025-04-29,CUST-0087,Headphones,Electronics,1,58.89,East,Online
+ORD-10331,2025-04-29,CUST-0020,Coffee Maker,Home,1,71.94,Central,Online
+ORD-10468,2025-04-29,CUST-0097,Smart Watch,Electronics,1,98.24,West,Online
+ORD-10664,2025-04-29,CUST-0137,Running Shoes,Apparel,1,71.97,North,Online
+ORD-10718,2025-04-29,CUST-0107,Headphones,Electronics,2,62.29,Central,Mobile App
+ORD-11166,2025-04-29,CUST-0118,Coffee Maker,Home,2,77.72,Central,Mobile App
+ORD-10044,2025-04-30,CUST-0038,Desk Lamp,Home,2,35.14,East,Marketplace
+ORD-10123,2025-04-30,CUST-0003,Throw Blanket,Home,1,41.44,East,Online
+ORD-10496,2025-04-30,CUST-0017,Skin Care Set,Beauty,1,41.1,North,Marketplace
+ORD-10513,2025-05-02,CUST-0008,Smart Watch,Electronics,1,97.37,Central,Marketplace
+ORD-11298,2025-05-02,CUST-0070,Sunscreen,Beauty,1,16.52,Central,Mobile App
+ORD-10189,2025-05-03,CUST-0109,Headphones,Electronics,1,55.99,North,Online
+ORD-10612,2025-05-03,CUST-0116,Face Moisturizer,Beauty,1,26.07,East,Mobile App
+ORD-11366,2025-05-03,CUST-0018,Throw Blanket,Home,1,46.18,Central,Mobile App
+ORD-10300,2025-05-04,CUST-0089,Hoodie,Apparel,2,45.49,West,Online
+ORD-11260,2025-05-04,CUST-0003,Hoodie,Apparel,1,44.57,East,Online
+ORD-10071,2025-05-05,CUST-0122,Face Moisturizer,Beauty,2,29.58,South,Mobile App
+ORD-10329,2025-05-05,CUST-0168,Hair Dryer,Beauty,1,62.05,North,Online
+ORD-11134,2025-05-05,CUST-0006,Smart Watch,Electronics,1,94.49,North,Marketplace
+ORD-10067,2025-05-06,CUST-0089,Coffee Maker,Home,2,76.86,West,Online
+ORD-11434,2025-05-06,CUST-0028,Throw Blanket,Home,2,43.67,East,Online
+ORD-10184,2025-05-07,CUST-0108,Storage Basket,Home,1,17.65,North,Mobile App
+ORD-10268,2025-05-07,CUST-0016,Hair Dryer,Beauty,1,53.55,West,Online
+ORD-11402,2025-05-07,CUST-0053,Bluetooth Speaker,Electronics,1,53.52,Central,Online
+ORD-10042,2025-05-08,CUST-0014,Bluetooth Speaker,Electronics,2,48.89,South,Online
+ORD-10347,2025-05-09,CUST-0085,Smart Watch,Electronics,3,87.14,Central,Online
+ORD-10363,2025-05-09,CUST-0026,Running Shoes,Apparel,1,78.51,North,Marketplace
+ORD-10617,2025-05-09,CUST-0026,Throw Blanket,Home,1,40.26,North,Marketplace
+ORD-10398,2025-05-10,CUST-0132,Backpack,Apparel,1,50.74,South,Online
+ORD-10428,2025-05-10,CUST-0137,Bluetooth Speaker,Electronics,1,43.78,North,Marketplace
+ORD-10570,2025-05-10,CUST-0012,Headphones,Electronics,1,57.47,West,Online
+ORD-10853,2025-05-10,CUST-0028,Smart Watch,Electronics,2,79.73,East,Online
+ORD-10791,2025-05-11,CUST-0015,Face Moisturizer,Beauty,3,26.17,South,Online
+ORD-11308,2025-05-11,CUST-0003,Smart Watch,Electronics,1,87.77,East,Mobile App
+ORD-10962,2025-05-12,CUST-0082,Throw Blanket,Home,1,42.78,North,Mobile App
+ORD-10143,2025-05-13,CUST-0084,Hoodie,Apparel,1,45.52,East,Online
+ORD-10263,2025-05-13,CUST-0023,Bluetooth Speaker,Electronics,1,49.69,North,Mobile App
+ORD-10008,2025-05-14,CUST-0025,Wireless Mouse,Electronics,3,25.35,East,Mobile App
+ORD-10024,2025-05-14,CUST-0022,Face Moisturizer,Beauty,1,30.0,West,Mobile App
+ORD-10029,2025-05-14,CUST-0077,Headphones,Electronics,3,61.08,East,Mobile App
+ORD-10588,2025-05-14,CUST-0164,Smart Watch,Electronics,1,93.02,South,Online
+ORD-10683,2025-05-14,CUST-0075,Storage Basket,Home,1,17.85,Central,Marketplace
+ORD-11102,2025-05-14,CUST-0006,Coffee Maker,Home,2,72.35,North,Marketplace
+ORD-11202,2025-05-14,CUST-0127,T-shirt,Apparel,1,20.94,North,Marketplace
+ORD-10633,2025-05-15,CUST-0092,Backpack,Apparel,1,56.39,North,Online
+ORD-10221,2025-05-16,CUST-0141,T-shirt,Apparel,1,22.64,East,Online
+ORD-11325,2025-05-16,CUST-0116,T-shirt,Apparel,1,24.13,East,Mobile App
+ORD-11340,2025-05-16,CUST-0156,T-shirt,Apparel,1,20.14,North,Marketplace
+ORD-10231,2025-05-18,CUST-0177,Coffee Maker,Home,3,67.42,North,Mobile App
+ORD-10694,2025-05-18,CUST-0074,Bluetooth Speaker,Electronics,2,51.32,West,Online
+ORD-11422,2025-05-18,CUST-0018,Headphones,Electronics,1,65.16,Central,Online
+ORD-11427,2025-05-18,CUST-0004,Running Shoes,Apparel,1,81.48,South,Mobile App
+ORD-10556,2025-05-19,CUST-0028,Smart Watch,Electronics,1,97.69,East,Online
+ORD-10818,2025-05-19,CUST-0006,Smart Watch,Electronics,1,95.4,North,Online
+ORD-11179,2025-05-20,CUST-0024,Smart Watch,Electronics,1,88.7,West,Online
+ORD-10765,2025-05-21,CUST-0006,Running Shoes,Apparel,1,69.63,North,Mobile App
+ORD-10935,2025-05-21,CUST-0138,Storage Basket,Home,1,19.93,South,Online
+ORD-11196,2025-05-21,CUST-0020,Backpack,Apparel,2,54.38,Central,Mobile App
+ORD-10025,2025-05-22,CUST-0156,Throw Blanket,Home,1,42.64,North,Online
+ORD-10335,2025-05-22,CUST-0003,Wireless Mouse,Electronics,1,23.46,East,Online
+ORD-10391,2025-05-22,CUST-0006,Bluetooth Speaker,Electronics,2,43.94,North,Online
+ORD-10083,2025-05-23,CUST-0153,Hoodie,Apparel,1,48.48,South,Mobile App
+ORD-10949,2025-05-23,CUST-0026,Bluetooth Speaker,Electronics,3,47.94,North,Marketplace
+ORD-11138,2025-05-23,CUST-0007,Storage Basket,Home,1,17.8,East,Online
+ORD-10096,2025-05-25,CUST-0026,Smart Watch,Electronics,2,80.14,North,Online
+ORD-11019,2025-05-25,CUST-0086,Backpack,Apparel,1,58.75,North,Marketplace
+ORD-11151,2025-05-25,CUST-0010,Desk Lamp,Home,1,38.48,East,Marketplace
+ORD-10483,2025-05-26,CUST-0118,Hoodie,Apparel,2,52.66,Central,Mobile App
+ORD-11449,2025-05-26,CUST-0104,Skin Care Set,Beauty,2,42.45,East,Mobile App
+ORD-10378,2025-05-27,CUST-0002,Throw Blanket,Home,1,41.07,East,Online
+ORD-10799,2025-05-27,CUST-0103,Skin Care Set,Beauty,1,46.66,North,Online
+ORD-11299,2025-05-27,CUST-0004,T-shirt,Apparel,1,24.35,South,Marketplace
+ORD-11319,2025-05-27,CUST-0055,Desk Lamp,Home,1,38.74,West,Online
+ORD-10838,2025-05-29,CUST-0015,Smart Watch,Electronics,1,94.98,South,Online
+ORD-11104,2025-05-29,CUST-0176,Wireless Mouse,Electronics,1,21.47,Central,Mobile App
+ORD-10057,2025-05-30,CUST-0018,Coffee Maker,Home,1,74.02,Central,Marketplace
+ORD-10727,2025-05-30,CUST-0023,Headphones,Electronics,2,57.82,North,Online
+ORD-11024,2025-05-30,CUST-0086,Wireless Mouse,Electronics,1,25.57,North,Online
+ORD-11068,2025-05-30,CUST-0084,Headphones,Electronics,2,66.66,East,Online
+ORD-10165,2025-05-31,CUST-0180,Bluetooth Speaker,Electronics,2,52.93,North,Online
+ORD-10238,2025-05-31,CUST-0028,Skin Care Set,Beauty,1,41.87,East,Online
+ORD-10481,2025-06-01,CUST-0003,T-shirt,Apparel,2,21.17,East,Online
+ORD-11315,2025-06-01,CUST-0012,Smart Watch,Electronics,2,99.09,West,Online
+ORD-10489,2025-06-02,CUST-0096,Storage Basket,Home,1,19.46,South,Marketplace
+ORD-10604,2025-06-02,CUST-0159,Running Shoes,Apparel,2,81.94,West,Mobile App
+ORD-10608,2025-06-03,CUST-0103,Coffee Maker,Home,2,68.05,North,Online
+ORD-10851,2025-06-03,CUST-0066,Desk Lamp,Home,2,32.35,West,Mobile App
+ORD-11005,2025-06-03,CUST-0081,Hoodie,Apparel,1,43.2,East,Online
+ORD-10142,2025-06-04,CUST-0087,Headphones,Electronics,3,67.31,East,Online
+ORD-11213,2025-06-05,CUST-0005,Running Shoes,Apparel,1,82.49,North,Marketplace
+ORD-11353,2025-06-05,CUST-0023,Sunscreen,Beauty,2,15.26,North,Online
+ORD-10040,2025-06-06,CUST-0119,Smart Watch,Electronics,1,98.43,South,Marketplace
+ORD-10452,2025-06-06,CUST-0116,Storage Basket,Home,1,19.78,East,Mobile App
+ORD-10800,2025-06-06,CUST-0024,Bluetooth Speaker,Electronics,2,49.05,West,Online
+ORD-10064,2025-06-07,CUST-0045,Desk Lamp,Home,1,31.09,East,Mobile App
+ORD-10138,2025-06-07,CUST-0147,Face Moisturizer,Beauty,1,27.53,West,Online
+ORD-10590,2025-06-07,CUST-0107,Skin Care Set,Beauty,2,50.53,Central,Online
+ORD-11243,2025-06-07,CUST-0069,Face Moisturizer,Beauty,3,29.4,North,Online
+ORD-10082,2025-06-08,CUST-0131,Wireless Mouse,Electronics,1,23.88,East,Online
+ORD-10454,2025-06-08,CUST-0005,Bluetooth Speaker,Electronics,1,49.74,North,Online
+ORD-10640,2025-06-08,CUST-0118,Desk Lamp,Home,1,35.72,Central,Online
+ORD-10938,2025-06-08,CUST-0008,Smart Watch,Electronics,1,83.18,Central,Mobile App
+ORD-11080,2025-06-08,CUST-0091,Coffee Maker,Home,1,72.77,Central,Online
+ORD-10114,2025-06-09,CUST-0008,Coffee Maker,Home,1,77.09,Central,Online
+ORD-11261,2025-06-09,CUST-0169,Bluetooth Speaker,Electronics,1,47.7,South,Online
+ORD-11376,2025-06-10,CUST-0104,T-shirt,Apparel,2,24.28,East,Online
+ORD-10872,2025-06-11,CUST-0060,Coffee Maker,Home,3,81.22,East,Mobile App
+ORD-10979,2025-06-11,CUST-0017,Throw Blanket,Home,2,43.66,North,Marketplace
+ORD-11112,2025-06-11,CUST-0078,Smart Watch,Electronics,1,96.34,East,Online
+ORD-10992,2025-06-12,CUST-0005,Smart Watch,Electronics,1,93.58,North,Online
+ORD-10376,2025-06-13,CUST-0021,T-shirt,Apparel,2,22.3,West,Online
+ORD-10578,2025-06-13,CUST-0013,Wireless Mouse,Electronics,1,25.73,South,Marketplace
+ORD-10997,2025-06-13,CUST-0058,Storage Basket,Home,1,17.05,West,Mobile App
+ORD-10139,2025-06-14,CUST-0017,Smart Watch,Electronics,2,86.01,North,Online
+ORD-10573,2025-06-14,CUST-0180,Face Moisturizer,Beauty,1,29.7,North,Mobile App
+ORD-11415,2025-06-14,CUST-0008,Coffee Maker,Home,1,75.61,Central,Online
+ORD-10432,2025-06-15,CUST-0136,Throw Blanket,Home,1,46.26,West,Marketplace
+ORD-10196,2025-06-16,CUST-0153,Storage Basket,Home,1,18.82,South,Online
+ORD-11175,2025-06-16,CUST-0007,Face Moisturizer,Beauty,1,26.99,East,Online
+ORD-10001,2025-06-17,CUST-0094,Backpack,Apparel,1,50.4,North,Marketplace
+ORD-10075,2025-06-17,CUST-0088,Throw Blanket,Home,1,45.88,West,Mobile App
+ORD-10310,2025-06-17,CUST-0114,Desk Lamp,Home,1,35.58,North,Online
+ORD-10530,2025-06-17,CUST-0131,Running Shoes,Apparel,1,79.91,East,Mobile App
+ORD-11274,2025-06-17,CUST-0180,Smart Watch,Electronics,1,85.32,North,Online
+ORD-10811,2025-06-18,CUST-0018,Backpack,Apparel,2,59.51,Central,Online
+ORD-10840,2025-06-18,CUST-0111,Throw Blanket,Home,1,39.28,West,Mobile App
+ORD-11146,2025-06-18,CUST-0018,Face Moisturizer,Beauty,1,29.36,Central,Online
+ORD-11407,2025-06-18,CUST-0150,Hoodie,Apparel,1,46.46,East,Mobile App
+ORD-10276,2025-06-19,CUST-0008,Storage Basket,Home,1,18.58,Central,Online
+ORD-11207,2025-06-19,CUST-0116,Skin Care Set,Beauty,1,43.79,East,Online
+ORD-11317,2025-06-19,CUST-0103,Headphones,Electronics,1,67.37,North,Online
+ORD-11333,2025-06-19,CUST-0007,Running Shoes,Apparel,3,75.38,East,Online
+ORD-10527,2025-06-20,CUST-0137,Hoodie,Apparel,2,48.75,North,Online
+ORD-11187,2025-06-20,CUST-0032,Hoodie,Apparel,1,43.68,Central,Marketplace
+ORD-10060,2025-06-21,CUST-0034,Hair Dryer,Beauty,1,51.44,Central,Online
+ORD-11081,2025-06-21,CUST-0160,Desk Lamp,Home,1,37.51,Central,Online
+ORD-10915,2025-06-22,CUST-0049,Skin Care Set,Beauty,1,42.29,North,Mobile App
+ORD-11354,2025-06-22,CUST-0118,T-shirt,Apparel,1,24.15,Central,Online
+ORD-10146,2025-06-23,CUST-0174,Smart Watch,Electronics,1,79.58,South,Mobile App
+ORD-10999,2025-06-23,CUST-0155,Backpack,Apparel,3,51.33,Central,Online
+ORD-10663,2025-06-24,CUST-0147,Bluetooth Speaker,Electronics,1,51.79,West,Mobile App
+ORD-10693,2025-06-25,CUST-0128,Headphones,Electronics,1,64.76,South,Marketplace
+ORD-10893,2025-06-26,CUST-0071,Bluetooth Speaker,Electronics,2,49.35,South,Marketplace
+ORD-10970,2025-06-27,CUST-0169,Sunscreen,Beauty,1,18.13,South,Mobile App
+ORD-11276,2025-06-27,CUST-0014,Desk Lamp,Home,1,37.97,South,Online
+ORD-11328,2025-06-27,CUST-0023,Headphones,Electronics,1,61.34,North,Online
+ORD-10745,2025-06-28,CUST-0047,Bluetooth Speaker,Electronics,1,45.07,North,Online
+ORD-10099,2025-06-29,CUST-0007,Wireless Mouse,Electronics,1,25.98,East,Mobile App
+ORD-10131,2025-06-29,CUST-0016,Running Shoes,Apparel,1,72.33,West,Marketplace
+ORD-10168,2025-06-29,CUST-0034,Sunscreen,Beauty,3,17.21,Central,Mobile App
+ORD-10696,2025-06-29,CUST-0030,Backpack,Apparel,1,53.57,Central,Online
+ORD-10709,2025-06-29,CUST-0104,Coffee Maker,Home,1,69.83,East,Mobile App
+ORD-10774,2025-06-30,CUST-0017,Wireless Mouse,Electronics,1,26.26,North,Mobile App
+ORD-11189,2025-07-01,CUST-0171,Backpack,Apparel,1,55.82,West,Marketplace
+ORD-10134,2025-07-02,CUST-0168,Bluetooth Speaker,Electronics,1,46.14,North,Online
+ORD-10286,2025-07-03,CUST-0166,Hoodie,Apparel,1,47.66,East,Marketplace
+ORD-10364,2025-07-03,CUST-0013,Desk Lamp,Home,1,36.17,South,Marketplace
+ORD-11358,2025-07-03,CUST-0028,Smart Watch,Electronics,3,79.1,East,Mobile App
+ORD-10832,2025-07-04,CUST-0068,Bluetooth Speaker,Electronics,1,52.35,Central,Mobile App
+ORD-11023,2025-07-04,CUST-0125,Backpack,Apparel,4,54.55,North,Mobile App
+ORD-11370,2025-07-04,CUST-0142,Coffee Maker,Home,1,72.06,North,Online
+ORD-10810,2025-07-05,CUST-0077,Backpack,Apparel,1,52.18,East,Marketplace
+ORD-10908,2025-07-05,CUST-0015,Desk Lamp,Home,1,37.61,South,Marketplace
+ORD-10091,2025-07-06,CUST-0108,Hoodie,Apparel,3,52.8,North,Mobile App
+ORD-10224,2025-07-06,CUST-0161,Headphones,Electronics,1,54.82,Central,Mobile App
+ORD-10927,2025-07-06,CUST-0134,Backpack,Apparel,1,55.02,West,Marketplace
+ORD-11153,2025-07-06,CUST-0079,Bluetooth Speaker,Electronics,1,51.91,North,Online
+ORD-10572,2025-07-07,CUST-0024,Coffee Maker,Home,2,67.8,West,Marketplace
+ORD-10226,2025-07-08,CUST-0132,Desk Lamp,Home,1,37.56,South,Online
+ORD-10486,2025-07-08,CUST-0038,T-shirt,Apparel,2,19.82,East,Online
+ORD-11017,2025-07-08,CUST-0011,Headphones,Electronics,2,68.9,East,Online
+ORD-11373,2025-07-09,CUST-0178,Running Shoes,Apparel,1,80.48,South,Mobile App
+ORD-11416,2025-07-09,CUST-0111,Running Shoes,Apparel,2,80.36,West,Online
+ORD-10266,2025-07-10,CUST-0003,Face Moisturizer,Beauty,1,28.66,East,Mobile App
+ORD-10427,2025-07-10,CUST-0107,Wireless Mouse,Electronics,1,21.82,Central,Online
+ORD-10540,2025-07-10,CUST-0004,Storage Basket,Home,1,18.79,South,Mobile App
+ORD-10523,2025-07-11,CUST-0157,Desk Lamp,Home,2,34.94,South,Marketplace
+ORD-10875,2025-07-11,CUST-0138,Bluetooth Speaker,Electronics,1,46.66,South,Mobile App
+ORD-11158,2025-07-11,CUST-0016,Running Shoes,Apparel,1,82.64,West,Online
+ORD-10624,2025-07-12,CUST-0004,Headphones,Electronics,1,65.57,South,Online
+ORD-10704,2025-07-12,CUST-0055,Coffee Maker,Home,1,83.53,West,Mobile App
+ORD-10975,2025-07-12,CUST-0114,T-shirt,Apparel,1,24.04,North,Marketplace
+ORD-11062,2025-07-12,CUST-0144,Hair Dryer,Beauty,1,61.55,South,Mobile App
+ORD-11425,2025-07-12,CUST-0097,Running Shoes,Apparel,1,84.06,West,Online
+ORD-10354,2025-07-13,CUST-0071,Throw Blanket,Home,2,38.62,South,Mobile App
+ORD-10385,2025-07-13,CUST-0133,Headphones,Electronics,1,58.14,South,Mobile App
+ORD-11039,2025-07-14,CUST-0141,Throw Blanket,Home,1,37.96,East,Online
+ORD-11226,2025-07-14,CUST-0135,Bluetooth Speaker,Electronics,1,45.24,Central,Mobile App
+ORD-10775,2025-07-15,CUST-0015,T-shirt,Apparel,1,22.57,South,Online
+ORD-10690,2025-07-16,CUST-0174,Headphones,Electronics,1,57.79,South,Mobile App
+ORD-10849,2025-07-16,CUST-0039,Wireless Mouse,Electronics,1,21.96,North,Mobile App
+ORD-11036,2025-07-16,CUST-0025,Coffee Maker,Home,1,66.76,East,Online
+ORD-10028,2025-07-17,CUST-0177,Smart Watch,Electronics,1,95.95,North,Online
+ORD-11433,2025-07-17,CUST-0098,Headphones,Electronics,1,67.8,Central,Online
+ORD-10490,2025-07-18,CUST-0018,Bluetooth Speaker,Electronics,2,45.34,Central,Online
+ORD-10939,2025-07-18,CUST-0029,Throw Blanket,Home,3,38.74,South,Online
+ORD-10948,2025-07-18,CUST-0025,Skin Care Set,Beauty,3,50.29,East,Online
+ORD-10643,2025-07-19,CUST-0033,Smart Watch,Electronics,1,93.56,South,Online
+ORD-10328,2025-07-20,CUST-0150,Coffee Maker,Home,1,77.71,East,Mobile App
+ORD-10406,2025-07-20,CUST-0016,Hoodie,Apparel,2,45.85,West,Mobile App
+ORD-10958,2025-07-20,CUST-0020,Sunscreen,Beauty,2,15.02,Central,Mobile App
+ORD-11132,2025-07-20,CUST-0060,Storage Basket,Home,2,20.83,East,Online
+ORD-10069,2025-07-21,CUST-0103,Wireless Mouse,Electronics,1,21.85,North,Mobile App
+ORD-10434,2025-07-21,CUST-0010,Storage Basket,Home,1,18.06,East,Online
+ORD-10641,2025-07-21,CUST-0130,Headphones,Electronics,1,58.26,North,Marketplace
+ORD-10478,2025-07-23,CUST-0116,Throw Blanket,Home,1,39.91,East,Online
+ORD-11398,2025-07-23,CUST-0134,Running Shoes,Apparel,4,74.42,West,Online
+ORD-10181,2025-07-24,CUST-0018,Coffee Maker,Home,1,80.14,Central,Online
+ORD-10735,2025-07-24,CUST-0147,Running Shoes,Apparel,1,77.25,West,Marketplace
+ORD-11161,2025-07-24,CUST-0145,T-shirt,Apparel,1,23.61,East,Online
+ORD-11214,2025-07-24,CUST-0081,Storage Basket,Home,2,17.24,East,Mobile App
+ORD-10002,2025-07-25,CUST-0017,Throw Blanket,Home,1,43.36,North,Online
+ORD-11044,2025-07-26,CUST-0046,Throw Blanket,Home,4,43.79,Central,Mobile App
+ORD-10144,2025-07-27,CUST-0175,Running Shoes,Apparel,1,80.72,South,Online
+ORD-10487,2025-07-27,CUST-0100,Skin Care Set,Beauty,1,41.82,North,Mobile App
+ORD-10564,2025-07-27,CUST-0104,Coffee Maker,Home,1,75.57,East,Marketplace
+ORD-11413,2025-07-28,CUST-0164,Hoodie,Apparel,1,45.75,South,Mobile App
+ORD-10557,2025-07-29,CUST-0108,Headphones,Electronics,1,65.95,North,Online
+ORD-10606,2025-07-30,CUST-0180,Backpack,Apparel,1,53.16,North,Marketplace
+ORD-10235,2025-07-31,CUST-0009,Wireless Mouse,Electronics,2,23.45,East,Online
+ORD-10444,2025-07-31,CUST-0167,Wireless Mouse,Electronics,1,23.99,East,Online
+ORD-10191,2025-08-01,CUST-0004,Hair Dryer,Beauty,1,57.29,South,Online
+ORD-10728,2025-08-01,CUST-0004,Throw Blanket,Home,1,40.66,South,Online
+ORD-10270,2025-08-02,CUST-0010,T-shirt,Apparel,2,22.16,East,Online
+ORD-10012,2025-08-03,CUST-0137,Running Shoes,Apparel,1,70.29,North,Online
+ORD-10797,2025-08-03,CUST-0001,Hair Dryer,Beauty,1,54.99,West,Online
+ORD-10425,2025-08-04,CUST-0140,Headphones,Electronics,3,55.08,East,Marketplace
+ORD-10550,2025-08-04,CUST-0167,Wireless Mouse,Electronics,1,24.16,East,Mobile App
+ORD-10730,2025-08-04,CUST-0034,Bluetooth Speaker,Electronics,1,45.66,Central,Online
+ORD-11204,2025-08-04,CUST-0002,Headphones,Electronics,2,55.4,East,Mobile App
+ORD-11444,2025-08-05,CUST-0036,Hoodie,Apparel,1,42.93,North,Mobile App
+ORD-10059,2025-08-06,CUST-0079,Headphones,Electronics,1,58.28,North,Online
+ORD-10552,2025-08-06,CUST-0008,Throw Blanket,Home,1,43.86,Central,Online
+ORD-10279,2025-08-07,CUST-0030,Hair Dryer,Beauty,1,59.4,Central,Online
+ORD-10443,2025-08-07,CUST-0130,Smart Watch,Electronics,2,89.86,North,Marketplace
+ORD-10525,2025-08-07,CUST-0014,Coffee Maker,Home,1,70.83,South,Online
+ORD-10055,2025-08-08,CUST-0011,Wireless Mouse,Electronics,2,21.5,East,Online
+ORD-10601,2025-08-08,CUST-0029,Smart Watch,Electronics,1,95.5,South,Online
+ORD-10873,2025-08-08,CUST-0010,Throw Blanket,Home,1,40.88,East,Mobile App
+ORD-10120,2025-08-09,CUST-0006,Desk Lamp,Home,2,39.15,North,Mobile App
+ORD-10515,2025-08-09,CUST-0077,Sunscreen,Beauty,1,18.06,East,Mobile App
+ORD-10158,2025-08-10,CUST-0005,Smart Watch,Electronics,1,90.55,North,Marketplace
+ORD-10628,2025-08-10,CUST-0111,Storage Basket,Home,1,19.22,West,Marketplace
+ORD-11058,2025-08-10,CUST-0080,Face Moisturizer,Beauty,1,29.09,West,Online
+ORD-10105,2025-08-11,CUST-0112,Throw Blanket,Home,2,37.91,West,Marketplace
+ORD-10611,2025-08-11,CUST-0095,Bluetooth Speaker,Electronics,1,48.51,East,Online
+ORD-10759,2025-08-11,CUST-0004,Coffee Maker,Home,1,74.56,South,Mobile App
+ORD-11227,2025-08-11,CUST-0012,Hair Dryer,Beauty,1,57.61,West,Online
+ORD-11450,2025-08-11,CUST-0003,Bluetooth Speaker,Electronics,1,51.53,East,Online
+ORD-10591,2025-08-12,CUST-0142,Headphones,Electronics,3,67.85,North,Online
+ORD-10615,2025-08-12,CUST-0034,Running Shoes,Apparel,3,84.04,Central,Online
+ORD-10792,2025-08-12,CUST-0013,Headphones,Electronics,1,67.74,South,Mobile App
+ORD-11098,2025-08-12,CUST-0018,Storage Basket,Home,1,20.26,Central,Mobile App
+ORD-11351,2025-08-12,CUST-0005,Headphones,Electronics,1,64.42,North,Online
+ORD-10356,2025-08-13,CUST-0096,Bluetooth Speaker,Electronics,1,45.42,South,Mobile App
+ORD-11369,2025-08-13,CUST-0029,Backpack,Apparel,1,48.62,South,Online
+ORD-10397,2025-08-14,CUST-0025,Smart Watch,Electronics,1,88.04,East,Marketplace
+ORD-10707,2025-08-14,CUST-0141,Wireless Mouse,Electronics,1,22.19,East,Online
+ORD-11002,2025-08-14,CUST-0052,Skin Care Set,Beauty,2,46.18,East,Online
+ORD-11389,2025-08-14,CUST-0127,T-shirt,Apparel,2,23.06,North,Online
+ORD-10227,2025-08-16,CUST-0086,Headphones,Electronics,1,66.68,North,Marketplace
+ORD-10983,2025-08-16,CUST-0169,Wireless Mouse,Electronics,1,23.24,South,Marketplace
+ORD-10433,2025-08-17,CUST-0132,Running Shoes,Apparel,1,86.94,South,Marketplace
+ORD-10734,2025-08-17,CUST-0117,Storage Basket,Home,1,19.56,North,Marketplace
+ORD-10749,2025-08-17,CUST-0013,Backpack,Apparel,1,48.04,South,Online
+ORD-11165,2025-08-17,CUST-0050,Running Shoes,Apparel,1,74.58,West,Marketplace
+ORD-11210,2025-08-17,CUST-0105,Hoodie,Apparel,1,48.74,South,Marketplace
+ORD-11375,2025-08-17,CUST-0161,Desk Lamp,Home,1,33.21,Central,Online
+ORD-11394,2025-08-17,CUST-0088,Sunscreen,Beauty,2,16.78,West,Online
+ORD-10188,2025-08-18,CUST-0075,Throw Blanket,Home,1,41.15,Central,Mobile App
+ORD-10981,2025-08-18,CUST-0156,Coffee Maker,Home,1,66.2,North,Mobile App
+ORD-10922,2025-08-19,CUST-0132,Desk Lamp,Home,1,31.95,South,Marketplace
+ORD-10619,2025-08-20,CUST-0063,Hoodie,Apparel,1,43.7,South,Mobile App
+ORD-10723,2025-08-20,CUST-0114,Throw Blanket,Home,1,46.24,North,Online
+ORD-11030,2025-08-20,CUST-0030,Coffee Maker,Home,1,68.17,Central,Mobile App
+ORD-10717,2025-08-21,CUST-0174,Backpack,Apparel,1,50.72,South,Mobile App
+ORD-10417,2025-08-22,CUST-0013,Bluetooth Speaker,Electronics,1,44.6,South,Marketplace
+ORD-10140,2025-08-23,CUST-0104,Wireless Mouse,Electronics,2,25.77,East,Mobile App
+ORD-11197,2025-08-23,CUST-0178,Wireless Mouse,Electronics,1,23.96,South,Online
+ORD-11056,2025-08-24,CUST-0050,Bluetooth Speaker,Electronics,1,44.4,West,Mobile App
+ORD-10537,2025-08-25,CUST-0007,Throw Blanket,Home,1,39.89,East,Online
+ORD-11123,2025-08-25,CUST-0136,T-shirt,Apparel,2,23.36,West,Online
+ORD-11346,2025-08-25,CUST-0046,Skin Care Set,Beauty,1,46.17,Central,Online
+ORD-10781,2025-08-27,CUST-0092,Storage Basket,Home,1,19.2,North,Mobile App
+ORD-10966,2025-08-27,CUST-0014,Throw Blanket,Home,1,41.63,South,Online
+ORD-10632,2025-08-28,CUST-0025,Sunscreen,Beauty,2,17.29,East,Online
+ORD-10955,2025-08-28,CUST-0113,Throw Blanket,Home,3,44.2,West,Online
+ORD-10885,2025-08-29,CUST-0164,Face Moisturizer,Beauty,1,28.91,South,Marketplace
+ORD-11037,2025-08-29,CUST-0170,Sunscreen,Beauty,1,15.37,North,Online
+ORD-10701,2025-08-30,CUST-0072,Skin Care Set,Beauty,1,42.2,South,Online
+ORD-10896,2025-08-30,CUST-0013,Storage Basket,Home,1,19.4,South,Marketplace
+ORD-10700,2025-09-01,CUST-0002,Bluetooth Speaker,Electronics,1,54.74,East,Online
+ORD-10753,2025-09-01,CUST-0030,Storage Basket,Home,3,16.77,Central,Marketplace
+ORD-11406,2025-09-01,CUST-0014,Storage Basket,Home,2,19.51,South,Mobile App
+ORD-10183,2025-09-02,CUST-0022,Running Shoes,Apparel,1,80.95,West,Online
+ORD-10890,2025-09-02,CUST-0008,Bluetooth Speaker,Electronics,1,46.45,Central,Marketplace
+ORD-11111,2025-09-02,CUST-0019,Bluetooth Speaker,Electronics,2,51.61,North,Online
+ORD-11211,2025-09-02,CUST-0147,Coffee Maker,Home,1,71.16,West,Online
+ORD-11417,2025-09-02,CUST-0115,Headphones,Electronics,2,66.46,South,Online
+ORD-10164,2025-09-03,CUST-0020,Smart Watch,Electronics,2,96.31,Central,Online
+ORD-10511,2025-09-03,CUST-0030,T-shirt,Apparel,1,20.11,Central,Marketplace
+ORD-10648,2025-09-03,CUST-0051,Smart Watch,Electronics,3,91.83,South,Online
+ORD-10859,2025-09-03,CUST-0072,Smart Watch,Electronics,2,96.25,South,Online
+ORD-11070,2025-09-03,CUST-0077,Hoodie,Apparel,1,47.06,East,Online
+ORD-10702,2025-09-04,CUST-0016,Bluetooth Speaker,Electronics,1,53.69,West,Online
+ORD-10600,2025-09-05,CUST-0094,T-shirt,Apparel,3,19.78,North,Mobile App
+ORD-10037,2025-09-07,CUST-0173,Throw Blanket,Home,2,41.24,East,Mobile App
+ORD-11064,2025-09-07,CUST-0072,Smart Watch,Electronics,2,89.53,South,Online
+ORD-10185,2025-09-08,CUST-0082,Headphones,Electronics,1,64.27,North,Online
+ORD-10197,2025-09-08,CUST-0078,Throw Blanket,Home,1,47.04,East,Online
+ORD-10321,2025-09-08,CUST-0112,Headphones,Electronics,1,61.96,West,Marketplace
+ORD-11048,2025-09-08,CUST-0083,Throw Blanket,Home,1,40.09,East,Online
+ORD-11232,2025-09-08,CUST-0125,Desk Lamp,Home,1,35.49,North,Marketplace
+ORD-11342,2025-09-08,CUST-0149,Backpack,Apparel,3,50.7,West,Online
+ORD-10782,2025-09-09,CUST-0134,Sunscreen,Beauty,2,15.45,West,Online
+ORD-10401,2025-09-10,CUST-0116,Headphones,Electronics,3,69.27,East,Online
+ORD-11171,2025-09-10,CUST-0015,Coffee Maker,Home,1,76.29,South,Online
+ORD-10246,2025-09-11,CUST-0021,Bluetooth Speaker,Electronics,2,53.93,West,Marketplace
+ORD-11334,2025-09-11,CUST-0001,Wireless Mouse,Electronics,1,23.84,West,Online
+ORD-10090,2025-09-13,CUST-0117,Backpack,Apparel,2,58.13,North,Online
+ORD-10393,2025-09-13,CUST-0012,Wireless Mouse,Electronics,1,24.32,West,Marketplace
+ORD-11263,2025-09-13,CUST-0147,Hair Dryer,Beauty,1,51.14,West,Mobile App
+ORD-10038,2025-09-14,CUST-0114,Desk Lamp,Home,1,32.89,North,Marketplace
+ORD-10154,2025-09-14,CUST-0083,Face Moisturizer,Beauty,1,31.22,East,Marketplace
+ORD-10584,2025-09-14,CUST-0016,Desk Lamp,Home,2,31.42,West,Online
+ORD-11016,2025-09-14,CUST-0069,Throw Blanket,Home,2,46.87,North,Mobile App
+ORD-11178,2025-09-15,CUST-0040,Headphones,Electronics,1,60.01,Central,Mobile App
+ORD-11424,2025-09-17,CUST-0002,Hair Dryer,Beauty,1,56.1,East,Online
+ORD-10746,2025-09-18,CUST-0085,Backpack,Apparel,1,47.89,Central,Mobile App
+ORD-11347,2025-09-18,CUST-0155,Wireless Mouse,Electronics,2,25.65,Central,Marketplace
+ORD-10593,2025-09-19,CUST-0092,Smart Watch,Electronics,1,85.83,North,Online
+ORD-11241,2025-09-19,CUST-0078,Wireless Mouse,Electronics,1,25.72,East,Mobile App
+ORD-10471,2025-09-20,CUST-0111,Skin Care Set,Beauty,3,48.33,West,Marketplace
+ORD-10656,2025-09-20,CUST-0164,Bluetooth Speaker,Electronics,1,44.99,South,Mobile App
+ORD-10924,2025-09-20,CUST-0154,Face Moisturizer,Beauty,1,31.21,East,Mobile App
+ORD-10688,2025-09-21,CUST-0094,Storage Basket,Home,1,20.42,North,Online
+ORD-11240,2025-09-21,CUST-0116,Smart Watch,Electronics,1,93.94,East,Mobile App
+ORD-10724,2025-09-22,CUST-0016,Throw Blanket,Home,1,42.34,West,Marketplace
+ORD-11159,2025-09-22,CUST-0152,Coffee Maker,Home,2,75.13,Central,Marketplace
+ORD-10440,2025-09-24,CUST-0066,Running Shoes,Apparel,1,78.83,West,Mobile App
+ORD-11106,2025-09-24,CUST-0091,T-shirt,Apparel,1,21.37,Central,Mobile App
+ORD-10713,2025-09-25,CUST-0176,Hair Dryer,Beauty,1,56.7,Central,Online
+ORD-10836,2025-09-25,CUST-0019,Coffee Maker,Home,1,77.22,North,Mobile App
+ORD-11007,2025-09-25,CUST-0084,Bluetooth Speaker,Electronics,1,47.64,East,Mobile App
+ORD-11216,2025-09-25,CUST-0001,Desk Lamp,Home,1,38.62,West,Marketplace
+ORD-10626,2025-09-26,CUST-0017,Hair Dryer,Beauty,1,56.51,North,Online
+ORD-10679,2025-09-26,CUST-0157,Face Moisturizer,Beauty,2,30.81,South,Online
+ORD-10543,2025-09-27,CUST-0021,Hoodie,Apparel,1,44.52,West,Online
+ORD-10190,2025-09-28,CUST-0094,Running Shoes,Apparel,2,85.38,North,Mobile App
+ORD-10422,2025-09-28,CUST-0025,Backpack,Apparel,2,56.01,East,Online
+ORD-11267,2025-09-28,CUST-0147,Wireless Mouse,Electronics,1,25.05,West,Marketplace
+ORD-11173,2025-09-29,CUST-0139,Bluetooth Speaker,Electronics,1,52.29,Central,Mobile App
+ORD-11400,2025-09-29,CUST-0154,Storage Basket,Home,2,20.24,East,Mobile App
+ORD-10031,2025-10-01,CUST-0165,Desk Lamp,Home,1,34.51,West,Mobile App
+ORD-10766,2025-10-01,CUST-0009,Headphones,Electronics,1,56.71,East,Mobile App
+ORD-10049,2025-10-02,CUST-0153,T-shirt,Apparel,1,19.8,South,Online
+ORD-10677,2025-10-02,CUST-0131,Wireless Mouse,Electronics,1,26.46,East,Marketplace
+ORD-10212,2025-10-03,CUST-0067,Wireless Mouse,Electronics,1,22.33,East,Online
+ORD-10429,2025-10-03,CUST-0105,Hair Dryer,Beauty,1,61.21,South,Mobile App
+ORD-10519,2025-10-03,CUST-0006,Hair Dryer,Beauty,1,53.57,North,Marketplace
+ORD-10533,2025-10-03,CUST-0159,Face Moisturizer,Beauty,2,28.26,West,Mobile App
+ORD-11077,2025-10-04,CUST-0144,Skin Care Set,Beauty,1,48.39,South,Online
+ORD-10301,2025-10-05,CUST-0140,Hair Dryer,Beauty,1,58.3,East,Marketplace
+ORD-10524,2025-10-05,CUST-0100,Coffee Maker,Home,2,70.94,North,Online
+ORD-10682,2025-10-05,CUST-0147,Smart Watch,Electronics,1,83.77,West,Online
+ORD-10721,2025-10-05,CUST-0017,Backpack,Apparel,1,55.09,North,Mobile App
+ORD-10786,2025-10-05,CUST-0022,Smart Watch,Electronics,1,81.59,West,Online
+ORD-10976,2025-10-06,CUST-0001,Smart Watch,Electronics,2,91.17,West,Online
+ORD-11314,2025-10-06,CUST-0131,T-shirt,Apparel,1,20.76,East,Online
+ORD-11096,2025-10-07,CUST-0090,Smart Watch,Electronics,2,81.43,East,Mobile App
+ORD-11288,2025-10-07,CUST-0088,Face Moisturizer,Beauty,1,29.39,West,Online
+ORD-10403,2025-10-08,CUST-0025,T-shirt,Apparel,1,21.68,East,Online
+ORD-10005,2025-10-09,CUST-0004,Headphones,Electronics,1,61.22,South,Mobile App
+ORD-10951,2025-10-09,CUST-0140,Backpack,Apparel,1,59.13,East,Online
+ORD-10155,2025-10-10,CUST-0139,Desk Lamp,Home,3,38.5,Central,Online
+ORD-10705,2025-10-10,CUST-0100,T-shirt,Apparel,1,22.44,North,Mobile App
+ORD-10848,2025-10-10,CUST-0019,Coffee Maker,Home,1,78.5,North,Mobile App
+ORD-10506,2025-10-11,CUST-0134,T-shirt,Apparel,1,22.5,West,Marketplace
+ORD-10585,2025-10-11,CUST-0158,Storage Basket,Home,1,20.69,North,Mobile App
+ORD-10202,2025-10-12,CUST-0007,Wireless Mouse,Electronics,2,22.03,East,Marketplace
+ORD-10324,2025-10-13,CUST-0150,T-shirt,Apparel,1,24.22,East,Online
+ORD-10917,2025-10-13,CUST-0152,Desk Lamp,Home,1,34.13,Central,Online
+ORD-11142,2025-10-13,CUST-0118,Face Moisturizer,Beauty,1,28.82,Central,Online
+ORD-11420,2025-10-13,CUST-0151,Storage Basket,Home,2,18.39,South,Mobile App
+ORD-11003,2025-10-14,CUST-0014,Coffee Maker,Home,1,68.37,South,Mobile App
+ORD-10383,2025-10-15,CUST-0058,Hair Dryer,Beauty,1,56.14,West,Mobile App
+ORD-11316,2025-10-15,CUST-0012,Face Moisturizer,Beauty,2,27.42,West,Mobile App
+ORD-11419,2025-10-15,CUST-0027,Throw Blanket,Home,3,38.96,West,Marketplace
+ORD-10045,2025-10-16,CUST-0025,Backpack,Apparel,1,51.24,East,Mobile App
+ORD-10808,2025-10-16,CUST-0144,Hoodie,Apparel,1,46.06,South,Mobile App
+ORD-10426,2025-10-17,CUST-0160,Throw Blanket,Home,2,40.98,Central,Mobile App
+ORD-10592,2025-10-17,CUST-0122,Smart Watch,Electronics,1,84.27,South,Online
+ORD-10883,2025-10-17,CUST-0007,Smart Watch,Electronics,1,94.13,East,Online
+ORD-10802,2025-10-18,CUST-0132,Sunscreen,Beauty,1,16.23,South,Mobile App
+ORD-10855,2025-10-18,CUST-0174,Storage Basket,Home,1,21.26,South,Online
+ORD-11083,2025-10-18,CUST-0059,T-shirt,Apparel,1,19.93,West,Marketplace
+ORD-11234,2025-10-19,CUST-0071,Coffee Maker,Home,2,69.51,South,Mobile App
+ORD-11438,2025-10-19,CUST-0091,Hair Dryer,Beauty,1,58.54,Central,Online
+ORD-10136,2025-10-20,CUST-0004,Bluetooth Speaker,Electronics,1,54.65,South,Marketplace
+ORD-10237,2025-10-20,CUST-0119,Bluetooth Speaker,Electronics,1,52.24,South,Online
+ORD-10240,2025-10-20,CUST-0029,Wireless Mouse,Electronics,1,24.66,South,Online
+ORD-10596,2025-10-20,CUST-0048,Headphones,Electronics,1,56.37,South,Online
+ORD-11114,2025-10-20,CUST-0060,Wireless Mouse,Electronics,2,24.5,East,Mobile App
+ORD-10333,2025-10-21,CUST-0168,Backpack,Apparel,1,48.74,North,Mobile App
+ORD-10674,2025-10-21,CUST-0038,Hair Dryer,Beauty,1,51.58,East,Online
+ORD-10828,2025-10-21,CUST-0166,Smart Watch,Electronics,1,90.91,East,Online
+ORD-11066,2025-10-21,CUST-0046,Coffee Maker,Home,1,67.43,Central,Online
+ORD-11312,2025-10-21,CUST-0143,Throw Blanket,Home,1,38.97,West,Mobile App
+ORD-10182,2025-10-22,CUST-0128,Smart Watch,Electronics,1,84.57,South,Mobile App
+ORD-10456,2025-10-22,CUST-0004,Backpack,Apparel,1,60.18,South,Marketplace
+ORD-10325,2025-10-23,CUST-0043,Sunscreen,Beauty,1,15.92,West,Online
+ORD-10400,2025-10-23,CUST-0172,Wireless Mouse,Electronics,1,26.0,North,Online
+ORD-10566,2025-10-23,CUST-0023,Wireless Mouse,Electronics,1,21.83,North,Online
+ORD-10298,2025-10-24,CUST-0136,Hoodie,Apparel,2,51.33,West,Online
+ORD-10390,2025-10-24,CUST-0178,Wireless Mouse,Electronics,1,21.69,South,Online
+ORD-10722,2025-10-25,CUST-0019,Bluetooth Speaker,Electronics,1,47.93,North,Online
+ORD-10780,2025-10-26,CUST-0145,Wireless Mouse,Electronics,1,22.9,East,Marketplace
+ORD-10491,2025-10-27,CUST-0098,Headphones,Electronics,1,64.21,Central,Mobile App
+ORD-10559,2025-10-27,CUST-0150,Storage Basket,Home,3,17.43,East,Online
+ORD-10884,2025-10-27,CUST-0026,Smart Watch,Electronics,2,99.32,North,Mobile App
+ORD-11170,2025-10-27,CUST-0146,Bluetooth Speaker,Electronics,2,44.13,Central,Mobile App
+ORD-10255,2025-10-28,CUST-0152,Hoodie,Apparel,2,46.19,Central,Online
+ORD-11235,2025-10-28,CUST-0076,Throw Blanket,Home,1,37.65,North,Online
+ORD-11239,2025-10-28,CUST-0042,Sunscreen,Beauty,1,15.96,South,Marketplace
+ORD-10879,2025-10-29,CUST-0091,Smart Watch,Electronics,1,91.4,Central,Online
+ORD-10510,2025-10-30,CUST-0123,Desk Lamp,Home,1,38.16,East,Marketplace
+ORD-10587,2025-10-31,CUST-0014,Smart Watch,Electronics,1,78.99,South,Marketplace
+ORD-10925,2025-10-31,CUST-0099,Running Shoes,Apparel,2,79.0,Central,Online
+ORD-10964,2025-10-31,CUST-0088,Throw Blanket,Home,1,41.55,West,Mobile App
+ORD-11356,2025-10-31,CUST-0144,Running Shoes,Apparel,1,76.26,South,Mobile App
+ORD-10680,2025-11-01,CUST-0055,Sunscreen,Beauty,3,21.79,West,Online
+ORD-10932,2025-11-01,CUST-0162,Running Shoes,Apparel,1,99.41,Central,Mobile App
+ORD-10195,2025-11-02,CUST-0030,Smart Watch,Electronics,1,112.7,Central,Online
+ORD-10305,2025-11-02,CUST-0142,Wireless Mouse,Electronics,1,25.86,North,Online
+ORD-10408,2025-11-02,CUST-0005,Wireless Mouse,Electronics,1,24.46,North,Online
+ORD-10805,2025-11-02,CUST-0107,Skin Care Set,Beauty,1,58.77,Central,Online
+ORD-10006,2025-11-04,CUST-0012,Throw Blanket,Home,3,50.64,West,Mobile App
+ORD-11292,2025-11-04,CUST-0165,T-shirt,Apparel,1,25.08,West,Online
+ORD-11338,2025-11-04,CUST-0163,Hoodie,Apparel,3,61.22,North,Online
+ORD-10652,2025-11-05,CUST-0042,Hoodie,Apparel,2,59.0,South,Mobile App
+ORD-11251,2025-11-05,CUST-0150,Hoodie,Apparel,1,55.78,East,Mobile App
+ORD-10210,2025-11-06,CUST-0101,Face Moisturizer,Beauty,1,30.34,North,Online
+ORD-10250,2025-11-06,CUST-0022,Headphones,Electronics,1,67.72,West,Online
+ORD-10967,2025-11-06,CUST-0174,Backpack,Apparel,1,54.86,South,Marketplace
+ORD-11393,2025-11-06,CUST-0124,Backpack,Apparel,2,54.8,West,Mobile App
+ORD-11410,2025-11-06,CUST-0125,Coffee Maker,Home,1,87.2,North,Marketplace
+ORD-10522,2025-11-07,CUST-0157,Throw Blanket,Home,1,48.12,South,Mobile App
+ORD-10565,2025-11-07,CUST-0028,Backpack,Apparel,1,67.25,East,Marketplace
+ORD-10820,2025-11-08,CUST-0029,Hoodie,Apparel,1,52.96,South,Online
+ORD-11262,2025-11-08,CUST-0057,Headphones,Electronics,1,71.33,East,Mobile App
+ORD-11285,2025-11-08,CUST-0099,Coffee Maker,Home,1,93.06,Central,Mobile App
+ORD-10295,2025-11-09,CUST-0007,Throw Blanket,Home,4,45.35,East,Mobile App
+ORD-11032,2025-11-09,CUST-0012,Wireless Mouse,Electronics,1,28.85,West,Mobile App
+ORD-10969,2025-11-11,CUST-0098,Running Shoes,Apparel,1,95.48,Central,Online
+ORD-11269,2025-11-11,CUST-0101,Desk Lamp,Home,1,43.38,North,Online
+ORD-11442,2025-11-11,CUST-0098,Wireless Mouse,Electronics,1,25.11,Central,Online
+ORD-10344,2025-11-12,CUST-0017,Backpack,Apparel,1,64.0,North,Online
+ORD-11074,2025-11-12,CUST-0171,Smart Watch,Electronics,1,107.25,West,Marketplace
+ORD-10620,2025-11-13,CUST-0177,Throw Blanket,Home,1,53.25,North,Online
+ORD-11223,2025-11-14,CUST-0013,Hair Dryer,Beauty,1,68.21,South,Online
+ORD-10470,2025-11-15,CUST-0020,Smart Watch,Electronics,2,107.09,Central,Mobile App
+ORD-11174,2025-11-15,CUST-0013,Bluetooth Speaker,Electronics,2,58.39,South,Mobile App
+ORD-11418,2025-11-16,CUST-0136,Running Shoes,Apparel,1,97.77,West,Online
+ORD-10285,2025-11-17,CUST-0021,Headphones,Electronics,2,67.43,West,Online
+ORD-10289,2025-11-17,CUST-0102,Throw Blanket,Home,1,45.87,Central,Online
+ORD-10436,2025-11-17,CUST-0129,Skin Care Set,Beauty,1,47.34,North,Online
+ORD-11113,2025-11-17,CUST-0090,Hair Dryer,Beauty,2,66.85,East,Online
+ORD-10046,2025-11-18,CUST-0017,Bluetooth Speaker,Electronics,1,59.51,North,Online
+ORD-10409,2025-11-18,CUST-0001,T-shirt,Apparel,1,23.0,West,Mobile App
+ORD-10508,2025-11-18,CUST-0016,Wireless Mouse,Electronics,2,27.07,West,Marketplace
+ORD-10699,2025-11-19,CUST-0025,Desk Lamp,Home,1,37.96,East,Mobile App
+ORD-10649,2025-11-20,CUST-0010,Bluetooth Speaker,Electronics,2,50.39,East,Online
+ORD-11447,2025-11-20,CUST-0174,Smart Watch,Electronics,1,98.77,South,Marketplace
+ORD-10339,2025-11-21,CUST-0030,Wireless Mouse,Electronics,1,30.88,Central,Mobile App
+ORD-10501,2025-11-22,CUST-0009,T-shirt,Apparel,1,26.08,East,Online
+ORD-10762,2025-11-22,CUST-0006,Running Shoes,Apparel,1,100.62,North,Online
+ORD-10986,2025-11-22,CUST-0106,Coffee Maker,Home,3,87.07,East,Online
+ORD-11063,2025-11-22,CUST-0005,Headphones,Electronics,1,65.39,North,Marketplace
+ORD-11222,2025-11-22,CUST-0038,Desk Lamp,Home,1,42.39,East,Online
+ORD-11103,2025-11-23,CUST-0082,Headphones,Electronics,2,66.26,North,Online
+ORD-10293,2025-11-24,CUST-0139,Smart Watch,Electronics,1,101.71,Central,Mobile App
+ORD-10346,2025-11-24,CUST-0152,Wireless Mouse,Electronics,1,30.9,Central,Marketplace
+ORD-10479,2025-11-24,CUST-0144,Backpack,Apparel,1,65.57,South,Mobile App
+ORD-10535,2025-11-24,CUST-0017,Headphones,Electronics,2,73.82,North,Online
+ORD-11332,2025-11-24,CUST-0119,Wireless Mouse,Electronics,2,26.16,South,Online
+ORD-11061,2025-11-25,CUST-0100,Smart Watch,Electronics,1,98.61,North,Mobile App
+ORD-10248,2025-11-26,CUST-0024,Coffee Maker,Home,1,85.95,West,Online
+ORD-10260,2025-11-26,CUST-0082,Smart Watch,Electronics,1,98.34,North,Online
+ORD-10599,2025-11-26,CUST-0019,Headphones,Electronics,2,77.11,North,Mobile App
+ORD-10178,2025-11-27,CUST-0002,Throw Blanket,Home,1,51.72,East,Online
+ORD-10627,2025-11-27,CUST-0007,Throw Blanket,Home,1,53.66,East,Online
+ORD-10629,2025-11-28,CUST-0013,Running Shoes,Apparel,2,88.78,South,Online
+ORD-11291,2025-11-28,CUST-0055,Sunscreen,Beauty,4,21.39,West,Online
+ORD-11313,2025-11-28,CUST-0016,Headphones,Electronics,1,69.95,West,Online
+ORD-10672,2025-11-29,CUST-0146,Bluetooth Speaker,Electronics,1,61.12,Central,Marketplace
+ORD-11367,2025-11-29,CUST-0005,Bluetooth Speaker,Electronics,2,51.79,North,Online
+ORD-11403,2025-11-29,CUST-0006,Desk Lamp,Home,1,37.36,North,Marketplace
+ORD-10991,2025-11-30,CUST-0091,Wireless Mouse,Electronics,4,25.67,Central,Mobile App
+ORD-10342,2025-12-01,CUST-0173,Bluetooth Speaker,Electronics,1,55.16,East,Mobile App
+ORD-10863,2025-12-01,CUST-0026,Hair Dryer,Beauty,1,69.45,North,Mobile App
+ORD-11385,2025-12-01,CUST-0179,Bluetooth Speaker,Electronics,1,55.33,West,Mobile App
+ORD-10014,2025-12-02,CUST-0159,Hoodie,Apparel,2,48.88,West,Online
+ORD-10943,2025-12-02,CUST-0103,Hair Dryer,Beauty,1,58.95,North,Mobile App
+ORD-10977,2025-12-02,CUST-0116,Hoodie,Apparel,1,57.54,East,Mobile App
+ORD-11136,2025-12-02,CUST-0098,Desk Lamp,Home,1,37.84,Central,Online
+ORD-11440,2025-12-02,CUST-0167,Smart Watch,Electronics,4,91.27,East,Online
+ORD-10940,2025-12-03,CUST-0017,Headphones,Electronics,1,78.31,North,Online
+ORD-11086,2025-12-03,CUST-0004,Hoodie,Apparel,1,57.33,South,Mobile App
+ORD-11273,2025-12-05,CUST-0011,Desk Lamp,Home,1,42.65,East,Online
+ORD-10103,2025-12-06,CUST-0179,Sunscreen,Beauty,1,19.3,West,Marketplace
+ORD-10412,2025-12-06,CUST-0021,Face Moisturizer,Beauty,1,32.53,West,Mobile App
+ORD-11331,2025-12-06,CUST-0025,Wireless Mouse,Electronics,3,25.54,East,Online
+ORD-11072,2025-12-07,CUST-0125,Skin Care Set,Beauty,1,57.21,North,Online
+ORD-10758,2025-12-08,CUST-0095,Sunscreen,Beauty,2,21.39,East,Online
+ORD-10795,2025-12-09,CUST-0110,T-shirt,Apparel,1,26.52,Central,Online
+ORD-10126,2025-12-10,CUST-0013,Backpack,Apparel,1,60.89,South,Mobile App
+ORD-10203,2025-12-13,CUST-0140,Throw Blanket,Home,1,51.41,East,Online
+ORD-10692,2025-12-13,CUST-0016,T-shirt,Apparel,1,27.52,West,Mobile App
+ORD-11108,2025-12-14,CUST-0105,Coffee Maker,Home,2,93.11,South,Mobile App
+ORD-11368,2025-12-14,CUST-0169,Wireless Mouse,Electronics,1,25.25,South,Online
+ORD-10229,2025-12-15,CUST-0114,Wireless Mouse,Electronics,1,24.88,North,Mobile App
+ORD-11033,2025-12-15,CUST-0008,Bluetooth Speaker,Electronics,1,52.91,Central,Online
+ORD-10361,2025-12-16,CUST-0158,T-shirt,Apparel,3,25.86,North,Mobile App
+ORD-10960,2025-12-16,CUST-0014,Skin Care Set,Beauty,2,58.71,South,Online
+ORD-10177,2025-12-18,CUST-0117,Headphones,Electronics,3,73.75,North,Online
+ORD-10232,2025-12-18,CUST-0121,Face Moisturizer,Beauty,1,31.78,West,Marketplace
+ORD-10771,2025-12-20,CUST-0079,Bluetooth Speaker,Electronics,1,60.48,North,Mobile App
+ORD-11275,2025-12-20,CUST-0148,Running Shoes,Apparel,1,85.42,South,Online
+ORD-11414,2025-12-21,CUST-0059,Smart Watch,Electronics,1,114.43,West,Online
+ORD-10294,2025-12-22,CUST-0150,Backpack,Apparel,2,69.0,East,Marketplace
+ORD-10703,2025-12-23,CUST-0028,Bluetooth Speaker,Electronics,3,54.06,East,Mobile App
+ORD-10048,2025-12-24,CUST-0091,T-shirt,Apparel,1,25.91,Central,Mobile App
+ORD-10066,2025-12-24,CUST-0009,Bluetooth Speaker,Electronics,3,59.15,East,Online
+ORD-10526,2025-12-24,CUST-0002,Hoodie,Apparel,1,53.06,East,Online
+ORD-10931,2025-12-24,CUST-0128,Throw Blanket,Home,1,45.98,South,Online
+ORD-11169,2025-12-24,CUST-0029,Storage Basket,Home,1,22.11,South,Online
+ORD-11027,2025-12-25,CUST-0124,Wireless Mouse,Electronics,1,26.26,West,Marketplace
+ORD-10034,2025-12-27,CUST-0026,Coffee Maker,Home,1,86.21,North,Mobile App
+ORD-10666,2025-12-27,CUST-0081,Desk Lamp,Home,1,41.33,East,Online
+ORD-10353,2025-12-28,CUST-0018,Hoodie,Apparel,3,56.64,Central,Online
+ORD-10054,2025-12-30,CUST-0179,Bluetooth Speaker,Electronics,1,52.84,West,Marketplace
+ORD-10779,2025-12-30,CUST-0154,Hair Dryer,Beauty,1,59.01,East,Online
+ORD-10803,2025-12-30,CUST-0004,Hoodie,Apparel,1,57.67,South,Mobile App
+ORD-11191,2025-12-30,CUST-0143,Bluetooth Speaker,Electronics,1,60.98,West,Online
+ORD-10304,2025-12-31,CUST-0127,T-shirt,Apparel,1,22.88,North,Online
+ORD-10498,2025-12-31,CUST-0173,Smart Watch,Electronics,3,90.54,East,Online
+ORD-10635,2025-12-31,CUST-0105,Bluetooth Speaker,Electronics,1,53.66,South,Marketplace

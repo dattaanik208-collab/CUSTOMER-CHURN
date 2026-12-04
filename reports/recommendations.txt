@@ -1,0 +1,20 @@
+CUSTOMER CHURN & SALES TREND ANALYSIS — SUMMARY
+======================================================
+Dataset period: 2024-01-01 to 2025-12-31
+Valid order rows: 1,450 | Excluded rows: 0 | Customers: 180
+Total observed revenue: 101,974.71 (input currency)
+Top category: Electronics (39,458.16 revenue).
+Top region: East (24,073.97 revenue).
+Top channel: Online (52,493.49 revenue).
+High-value tier: 60 customers, 59,746.58 observed revenue.
+Inactive proxy: 25 customers (13.9%); last order was over 180 days before the dataset's final order date.
+Latest month revenue was 3,894.87; month-over-month change was -31.3%.
+
+ACTIONABLE RECOMMENDATIONS
+1. Protect high-value customers with useful loyalty benefits and early support; track repeat purchase rate and revenue from this group.
+2. Test a focused re-engagement offer for the 25 inactive customers, then compare return rate and campaign cost with a holdout group.
+3. Review inventory and campaign placement for Electronics, the highest-revenue category, while checking margin and stock availability.
+4. Use East as a region to study for successful products and messaging; validate demand before expanding spend elsewhere.
+5. Investigate monthly peaks and dips in monthly_trends.csv; coordinate promotions with inventory and measure results against the prior month and same month last year.
+
+Interpretation: these are descriptive findings from the supplied dataset. Inactivity is a simple rule-based proxy, not a prediction. For the included fictional sample, do not treat the findings as real business facts.
